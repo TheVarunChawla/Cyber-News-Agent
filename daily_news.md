@@ -1,92 +1,42 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-11-27 09:49 UTC_
+_Last run: 2026-11-30 10:03 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators
+Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money
 
 Published:
-2026-11-27 06:04 UTC
+2026-11-30 08:51 UTC
 
 Summary:
-Attackers using AI agents have broken into computer systems at Swiss organizations in four of five confirmed attacks, the first such cases in the country, the country's cybersecurity agency said yesterday.
+Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms.
 
-Three of the attacks targeted critical infrastructure operators, and two of those succeeded, with no major disruptions reported. The victims have not been named, and it is not known who is
+The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote
 
 URL:
-https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html
+https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html
 
 ------------------------------------------------------------
 
 Title:
-Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access
+Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic
 
 Published:
-2026-11-27 05:48 UTC
+2026-11-30 05:46 UTC
 
 Summary:
-Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution.
+A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication.
 
-The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT.
+The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0.
 
-"I found a path from a fresh, unauthenticated HTTP session to command execution as the Cacti server
-
-URL:
-https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html
-
-------------------------------------------------------------
-
-Title:
-ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories
-
-Published:
-2026-11-26 19:39 UTC
-
-Summary:
-A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking whether software works as expected only tells you so much.
-
-Then there’s the question of who gets to use what. Stolen logins are opening
+"An Erlang/OTP TLS client configured with full server authentication completes a
 
 URL:
-https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html
-
-------------------------------------------------------------
-
-Title:
-North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware
-
-Published:
-2026-11-26 15:13 UTC
-
-Summary:
-The threat actors behind the PolinRider campaign have been observed planting a Python loader in GitHub repositories, as evidence emerges that the activity may have started as far back as February 2025.
-
-"The loader hides in a small utils package or in conftest.py," SafeDep said in a report published this week. "When Python imports the file, the loader reads the newest transaction that an
-
-URL:
-https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html
-
-------------------------------------------------------------
-
-Title:
-Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls
-
-Published:
-2026-11-26 10:57 UTC
-
-Summary:
-Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about.
-
-At Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user.
-
-How an
-
-URL:
-https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html
+https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html
 
 ------------------------------------------------------------
 
@@ -95,72 +45,72 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-Microsoft pushes emergency hotpatch to fix Windows Server crashes
+easyDNS data breach exposes customer personal info, AWS keys
 
 Published:
-2026-11-27 09:08 UTC
+2026-11-30 08:53 UTC
 
 Summary:
-Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]
+Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/
+https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/
 
 ------------------------------------------------------------
 
 Title:
-New NFS2ROOT Linux flaw can let attackers gain root privileges
+New Balance Japan suffers breach exposing 3.7 million customer records
 
 Published:
-2026-11-27 08:06 UTC
+2026-11-29 15:16 UTC
 
 Summary:
-​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]
+New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/
+https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/
 
 ------------------------------------------------------------
 
 Title:
-OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug
+Webz.io launches self-service dark web APIs with free monthly credits
 
 Published:
-2026-11-26 21:06 UTC
+2026-11-29 14:20 UTC
 
 Summary:
-OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]
+Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/
+https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/
 
 ------------------------------------------------------------
 
 Title:
-NordVPN Black Friday Deal: Get 78% off VPN plans in 2026
+College Board confirms data breach after unauthorized password changes
 
 Published:
-2026-11-26 17:58 UTC
+2026-11-28 17:45 UTC
 
 Summary:
-NordVPN's 2026 Black Friday and Cyber Monday deal is now live, offering savings of up to 78% on VPN subscriptions, plus three extra months of protection. [...]
+College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/
+https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/
 
 ------------------------------------------------------------
 
 Title:
-Fake paid expert interviews impersonate brands to steal Google logins
+Q-Dir and DesktopOK Windows utilities compromised to push Python RAT
 
 Published:
-2026-11-26 17:15 UTC
+2026-11-28 15:32 UTC
 
 Summary:
-An ongoing phishing campaign dubbed "GoodGuys" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews and webinars. [...]
+Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/
+https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
 
 ------------------------------------------------------------
 
@@ -169,30 +119,44 @@ SOURCE : Cybersecurity Dive
 ============================================================
 
 Title:
-Microsoft remediates Azure flaw following attacks against Norwegian energy giants
+Cybersecurity patching needs a new model in the Frontier AI era
 
 Published:
-2026-11-25 15:36 UTC
+2026-11-30 10:00 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/X3kemzUTphFEaN5oM-fc_Q8g6HL5M-JcRjS36u3gxgk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTg5NjUyODI3LmpwZw==.webp" /></div></figure>Microsoft released a security update, but still recommends customers rotate credentials and secrets.
+Frontier AI has changed vulnerability management. To keep up, patching needs to be more strategic.
 
 URL:
-https://www.cybersecuritydive.com/news/microsoft-remediates-azure-flaw-following-attacks-against-norwegian-energy/875755/
+https://www.cybersecuritydive.com/spons/cybersecurity-patching-needs-a-new-model-in-the-frontier-ai-era/875431/
 
 ------------------------------------------------------------
 
 Title:
-Infrastructure security alliance tells CEOs to prioritize assets, test response and recovery
+Why it’s time to replace periodic scans with continuous vulnerability detection
 
 Published:
-2026-11-25 14:56 UTC
+2026-11-30 10:00 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/JAEJi2C5-NWzMkVJ_qYChxWwp2OZTNGvXdaArkd1GlU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDAyMTYxNDA5LmpwZw==.webp" /></div></figure>Recent technology outages offer a preview of a chaotic future. Executives can act now to minimize risks, a trade group for infrastructure operators said.
+How continuous detection helps teams find and fix exploitable risk faster.
 
 URL:
-https://www.cybersecuritydive.com/news/alliance-critical-infrastructure-guidance-cybersecurity-ai/875741/
+https://www.cybersecuritydive.com/spons/why-its-time-to-replace-periodic-scans-with-continuous-vulnerability-detec/875430/
+
+------------------------------------------------------------
+
+Title:
+Establishing a new equilibrium between AI and human SOC analysts
+
+Published:
+2026-11-30 10:00 UTC
+
+Summary:
+Modern security operations require a platform and operating model in which AI agents can independently identify issues.
+
+URL:
+https://www.cybersecuritydive.com/spons/establishing-a-new-equilibrium-between-ai-and-human-soc-analysts/875003/
 
 ------------------------------------------------------------
 
@@ -254,6 +218,8 @@ https://www.cisa.gov/news-events/news/cisa-kicks-critical-infrastructure-securit
 SOURCE : Palo Alto Unit42
 ============================================================
 
+[No articles in the last 48h - showing latest available]
+
 Title:
 The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense
 
@@ -269,9 +235,41 @@ https://unit42.paloaltonetworks.com/ai-threat-horizon/
 
 ------------------------------------------------------------
 
+Title:
+NGINX HTTP/2 Use-After-Free: CVE-2026-123633
+
+Published:
+2026-11-24 23:00 UTC
+
+Summary:
+Technical analysis of CVE-2026-123633, an NGINX HTTP/2 use-after-free flaw, with details on affected versions, sanitizer tests, and patch guidance.
+The post <a href="https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/">NGINX HTTP/2 Use-After-Free: CVE-2026-123633</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+
+URL:
+https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/
+
+------------------------------------------------------------
+
+Title:
+Recent Trends and Tactics of Agentic AI Attacks
+
+Published:
+2026-11-24 15:00 UTC
+
+Summary:
+We tracked campaigns where attackers deployed autonomous AI agents to automate multi-platform intrusions, using standard tools while leaving distinct operational traces.
+The post <a href="https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/">Recent Trends and Tactics of Agentic AI Attacks</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+
+URL:
+https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/
+
+------------------------------------------------------------
+
 ============================================================
 SOURCE : Cisco Talos
 ============================================================
+
+[No articles in the last 48h - showing latest available]
 
 Title:
 Oh, is it Thanksgiving? I hadn’t noticed!
@@ -651,32 +649,17 @@ SOURCE : Microsoft Security Blog
 ============================================================
 
 Title:
-What defenders need to know about ARTEX, the agentic AI framework threat actors abuse
+Defending against ARTEX with Microsoft Perception
 
 Published:
-2026-11-25 18:09 UTC
+2026-11-29 18:15 UTC
 
 Summary:
-The AI-powered penetration testing framework ARTEX has been abused by threat actors like Storm-0940, Storm-3358, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon to accelerate their existing workflows related to network reconnaissance, credential attacks, and web application exploitation.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/">What defenders need to know about ARTEX, the agentic AI framework threat actors abuse</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/">Defending against ARTEX with Microsoft Perception</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/
-
-------------------------------------------------------------
-
-Title:
-Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security
-
-Published:
-2026-11-25 17:15 UTC
-
-Summary:
-We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/">Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
-
-URL:
-https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/
+https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/
 
 ------------------------------------------------------------
 
