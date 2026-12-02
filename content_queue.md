@@ -1,42 +1,39 @@
 # LinkedIn Content Queue
 
-_Generated: 2026-11-30 10:03 UTC_
+_Generated: 2026-12-02 22:55 UTC_
 
 ## This post's topic
 
-**Ransomware Usually Starts Before Encryption**
+**What a VPN Actually Does**
 
 ## Format recommendation
 
 Use one of these; do not create all three for the same topic.
 
-- **Fastest:** a single image using this visual brief: Five-stage attack path: initial access, privilege escalation, lateral movement, data theft, encryption.
+- **Fastest:** a single image using this visual brief: Laptop to public Wi-Fi to a protected tunnel to VPN server to website; show the exposed and encrypted portions clearly.
 - **Best for saves:** a 5-slide PDF carousel:
-1. Ransomware: the full story
-2. Initial access
-3. Moving through the network
-4. Data theft
-5. Encryption and how to break the chain
-- **Most eye-catching:** a 5–8 second looping GIF: A five-step attacker path appears; blue-team controls block the path at each stage.
+1. What a VPN does
+2. The risky public Wi-Fi path
+3. The encrypted tunnel
+4. What a VPN cannot do
+5. Use it wisely
+- **Most eye-catching:** a 5–8 second looping GIF: Data packets travel openly, enter a coloured tunnel, and emerge safely at the other end.
 
 ## Ready-to-personalize LinkedIn caption
 
-The ransomware note is often the last visible step—not the beginning of the attack.
+A VPN is not a magic invisibility cloak. It is an encrypted tunnel.
 
-Many ransomware incidents begin with stolen credentials, phishing, exposed remote access, or an unpatched system. Attackers then move through the environment before deploying encryption.
+A VPN encrypts traffic between your device and the VPN server, especially useful on untrusted networks. It does not make unsafe downloads safe or stop every website from identifying you.
 
-What to remember: Focus on preventing the first foothold: secure identities, patch exposed systems, and monitor suspicious movement.
-
-Why this is timely: a recent security story made this concept relevant again. Use the news as supporting context—not as the whole post.
+What to remember: Think of a VPN as one security control in a larger toolkit—not a replacement for good browsing habits.
 
 What part of this topic would you like me to explain next?
 
-#Cybersecurity #Ransomware #IncidentResponse
+#Cybersecurity #VPN #NetworkSecurity
 
 ## Optional current-event context
 
-- Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money
-- easyDNS data breach exposes customer personal info, AWS keys
+- No matching story needed; this is an evergreen learning post.
 
 ## Before publishing
 
