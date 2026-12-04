@@ -1,93 +1,92 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-02 22:55 UTC_
+_Last run: 2026-12-04 13:34 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction
+GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers
 
 Published:
-2026-12-02 15:30 UTC
+2026-12-04 12:02 UTC
 
 Summary:
-Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.
+A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.
 
-They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QPR2 with a security patch level of 2026-12-01 or later.
-
-Two of them could be
+Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors
 
 URL:
-https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html
+https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
 
 ------------------------------------------------------------
 
 Title:
-HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access
+Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data
 
 Published:
-2026-12-02 14:57 UTC
+2026-12-04 11:36 UTC
 
 Summary:
-Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.
+Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.
 
-The vulnerabilities are listed below -
+The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.
 
-
-  CVE-2026-137285 (CVSS score: 10.0) - A hard-coded credentials vulnerability that
+Its
 
 URL:
-https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html
+https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
 
 ------------------------------------------------------------
 
 Title:
-New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation
+ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway
 
 Published:
-2026-12-02 13:30 UTC
+2026-12-04 11:01 UTC
 
 Summary:
-The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.
+On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.
 
-The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at Robusta Technology Group. It's an incomplete fix
+The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl
 
 URL:
-https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html
+https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
 
 ------------------------------------------------------------
 
 Title:
-Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI
+Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns
 
 Published:
-2026-12-02 11:30 UTC
+2026-12-04 09:56 UTC
 
 Summary:
-Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security.
+Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
 
-People get so wrapped up in the complexity of these technologies that they
+From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a
 
 URL:
-https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html
+https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
 
 ------------------------------------------------------------
 
 Title:
-New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens
+New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets
 
 Published:
-2026-12-02 09:26 UTC
+2026-12-04 07:26 UTC
 
 Summary:
-Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server.
+An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.
 
-Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity
+The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.
+
+Zimbra released version 10.1.22 the same day, but the
 
 URL:
-https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html
+https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
 
 ------------------------------------------------------------
 
@@ -96,78 +95,120 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-Osaic Wealth data breach impacts personal info of 3.3 million people
+OpenEMR healthcare software bugs exploited for credential theft
 
 Published:
-2026-12-02 22:32 UTC
+2026-12-04 13:05 UTC
 
 Summary:
-Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]
+Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/
+https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/
 
 ------------------------------------------------------------
 
 Title:
-Autonomous AI attack targeted Perplexity to steal cloud credentials
+Hackers now exploiting critical Veeam flaws patched in August
 
 Published:
-2026-12-02 21:06 UTC
+2026-12-04 10:50 UTC
 
 Summary:
-Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]
+Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/
+https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/
 
 ------------------------------------------------------------
 
 Title:
-New TZRat Android malware silently livestreams victims’ screens
+Meta faces massive EU fine over Facebook, Instagram scam ads
 
 Published:
-2026-12-02 20:57 UTC
+2026-12-04 09:44 UTC
 
 Summary:
-A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]
+The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/
+https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/
 
 ------------------------------------------------------------
 
 Title:
-AI pentest tool used to breach ISP’s Linux servers, steal customer data
+Woolworths discloses data breach affecting up to 14 million Australians
 
 Published:
-2026-12-02 19:30 UTC
+2026-12-04 08:38 UTC
 
 Summary:
-Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]
+Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/
+https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/
 
 ------------------------------------------------------------
 
 Title:
-Foxconn confirms security breach after hackers demand $15 million
+Hackers exploit new Acronis Backup vulnerability in the wild
 
 Published:
-2026-12-02 19:28 UTC
+2026-12-04 07:37 UTC
 
 Summary:
-Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]
+Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/
+https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/
 
 ------------------------------------------------------------
 
 ============================================================
 SOURCE : Cybersecurity Dive
 ============================================================
+
+Title:
+UK to enact ransomware payments ban for public sector and critical infrastructure
+
+Published:
+2026-12-03 15:47 UTC
+
+Summary:
+<figure><div><img src="https://imgproxy.divecdn.com/3tytE4F2Hg2jaguKL8Tm123QQLI2Ge8VON9kfxpfMic/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BQkdfSlNfYWRqdXN0ZWRfLV8xLmpwZWc=.webp" /></div></figure>The government will also require mandatory reporting of attacks for large and medium-sized businesses.
+
+URL:
+https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/
+
+------------------------------------------------------------
+
+Title:
+Foxconn confirms cyberattack following threat actor breach claim
+
+Published:
+2026-12-03 15:24 UTC
+
+Summary:
+<figure><div><img src="https://imgproxy.divecdn.com/dyGFr0LUVY4bVwDkVGymjA7bqyF8kvedfXIAbM_sHOo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9FbnBoYXNlX1NoaXBtZW50MDFfMjAyMy0xMS5qcGc=.webp" /></div></figure>The electronics manufacturer said the incident will have no material impact on operations or finances.
+
+URL:
+https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/
+
+------------------------------------------------------------
+
+Title:
+Cybersecurity experts urge calm as government encryption warnings spark confusion
+
+Published:
+2026-12-03 15:19 UTC
+
+Summary:
+<figure><div><img src="https://imgproxy.divecdn.com/EtpiLUdaLumxbuI6TWrFsO9E1R0Yw4-m2dJbW2HiJHg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTgyMjI2NDUxLmpwZw==.webp" /></div></figure>There is no evidence that AI has cracked modern encryption, experts said, but businesses should move quickly to adopt new algorithms all the same.
+
+URL:
+https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/
+
+------------------------------------------------------------
 
 Title:
 Attackers use AI to target Linux systems at key firms
@@ -197,34 +238,6 @@ https://www.cybersecuritydive.com/news/agentic-attacks-critical-flaws-demand-inc
 
 ------------------------------------------------------------
 
-Title:
-FBI rolls out Countershift program in response to surge in AI-enabled attacks
-
-Published:
-2026-12-01 15:54 UTC
-
-Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/7kkKwj8Ynim0y_i5SppfjXKGaouFgna3UuRO95CWD1M/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy03MzUzNDI5MC5qcGc=.webp" /></div></figure>The campaign is designed to help organizations build resilience at a time when security teams are being overwhelmed.
-
-URL:
-https://www.cybersecuritydive.com/news/fbi-countershift-program-surge-ai-enabled-attacks/875996/
-
-------------------------------------------------------------
-
-Title:
-CISA shares advice for repelling agentic AI-fueled cyberattacks
-
-Published:
-2026-12-01 15:22 UTC
-
-Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/p1t777lvRYTMuNm-9ZruuRPB3bo1Gk03gNobbnqCDZc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DSVNBX2hlYWRlci5qcGc=.webp" /></div></figure>The cyber agency confirmed that hackers had used powerful new tools to target federal networks.
-
-URL:
-https://www.cybersecuritydive.com/news/cisa-ai-artex-agentic-frameworks-warning/875989/
-
-------------------------------------------------------------
-
 ============================================================
 SOURCE : Trend Micro
 ============================================================
@@ -234,6 +247,8 @@ SOURCE : Trend Micro
 ============================================================
 SOURCE : CISA
 ============================================================
+
+[No articles in the last 48h - showing latest available]
 
 Title:
 Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities
@@ -249,9 +264,67 @@ https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptograp
 
 ------------------------------------------------------------
 
+Title:
+CISA Announces Enhanced Reporting Form for Cyber Incidents
+
+Published:
+2026-11-09 12:00 UTC
+
+Summary:
+
+
+URL:
+https://www.cisa.gov/news-events/news/cisa-announces-enhanced-reporting-form-cyber-incidents
+
+------------------------------------------------------------
+
+Title:
+CISA, FBI, HHS, USDA, and DOT Urge Critical Infrastructure To Strengthen Industrial Refrigeration and Cold Chain Monitoring Systems Cybersecurity
+
+Published:
+2026-11-05 12:00 UTC
+
+Summary:
+
+
+URL:
+https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-infrastructure-strengthen-industrial-refrigeration-and-cold
+
+------------------------------------------------------------
+
 ============================================================
 SOURCE : Palo Alto Unit42
 ============================================================
+
+Title:
+The Risk of Consumer-to-Corporate Re-Sent Emails
+
+Published:
+2026-12-03 23:00 UTC
+
+Summary:
+Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways.
+The post <a href="https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/">The Risk of Consumer-to-Corporate Re-Sent Emails</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+
+URL:
+https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/
+
+------------------------------------------------------------
+
+Title:
+Perspectives on the Cryptographic Threat Horizon
+
+Published:
+2026-12-02 23:00 UTC
+
+Summary:
+Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential.
+The post <a href="https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/">Perspectives on the Cryptographic Threat Horizon</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+
+URL:
+https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/
+
+------------------------------------------------------------
 
 Title:
 Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems
@@ -268,51 +341,35 @@ https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
 
 ------------------------------------------------------------
 
-Title:
-Pushing the Boundaries of PPL: EDR Tampering via PPLhost
-
-Published:
-2026-12-01 23:00 UTC
-
-Summary:
-We made PPLhost as a PoC for BYOVSDLL and Custom Service Routine, allowing bypass of Windows Protected Process Light after admin compromise.
-The post <a href="https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/">Pushing the Boundaries of PPL: EDR Tampering via PPLhost</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
-
-URL:
-https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/
-
-------------------------------------------------------------
-
-Title:
-A Tipping Point: Incident Response and  This Moment in Cybersecurity
-
-Published:
-2026-12-01 21:45 UTC
-
-Summary:
-Unit 42 addresses how AI is increasing the speed and volume of cyberattacks, urging organizations to adopt AI-powered defenses and autonomous containment.
-The post <a href="https://unit42.paloaltonetworks.com/black-october/">A Tipping Point: Incident Response and  This Moment in Cybersecurity</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
-
-URL:
-https://unit42.paloaltonetworks.com/black-october/
-
-------------------------------------------------------------
-
 ============================================================
 SOURCE : Cisco Talos
 ============================================================
 
 Title:
-The times, they are a-changing: A look at evolving third-party testing in the agentic AI era
+The Good Chocolate
 
 Published:
-2026-12-01 11:00 UTC
+2026-12-03 19:00 UTC
 
 Summary:
-Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.
+Who can resist skipping straight to the "Good Chocolate" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.
 
 URL:
-https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/
+https://blog.talosintelligence.com/the-good-chocolate/
+
+------------------------------------------------------------
+
+Title:
+Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain
+
+Published:
+2026-12-03 11:00 UTC
+
+Summary:
+Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.
+
+URL:
+https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/
 
 ------------------------------------------------------------
 
@@ -652,32 +709,32 @@ SOURCE : Microsoft Security Blog
 ============================================================
 
 Title:
-Threat actors use AI-assisted framework to target Linux systems
+What’s new in Microsoft Security: December 2026
 
 Published:
-2026-12-01 22:34 UTC
+2026-12-03 17:00 UTC
 
 Summary:
-Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/">Threat actors use AI-assisted framework to target Linux systems</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/">What&#8217;s new in Microsoft Security: December 2026</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
+https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/
 
 ------------------------------------------------------------
 
 Title:
-Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems
+Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor
 
 Published:
-2026-12-01 17:00 UTC
+2026-12-03 02:34 UTC
 
 Summary:
-​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/">Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems </a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/">Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/
+https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/
 
 ------------------------------------------------------------
 
