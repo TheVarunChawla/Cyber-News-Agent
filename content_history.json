@@ -195,6 +195,10 @@
     {
       "date": "2026-12-04",
       "slug": "mfa-is-not-magic"
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "encryption-basics"
     }
   ]
 }

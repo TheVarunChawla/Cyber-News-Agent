@@ -1,41 +1,39 @@
 # LinkedIn Content Queue
 
-_Generated: 2026-12-04 13:34 UTC_
+_Generated: 2026-12-07 10:03 UTC_
 
 ## This post's topic
 
-**MFA Is Important, But It Is Not Magic**
+**Encryption in Plain English**
 
 ## Format recommendation
 
 Use one of these; do not create all three for the same topic.
 
-- **Fastest:** a single image using this visual brief: A password gate, an MFA gate, and a separate browser-session path. Show that the third path needs its own protection.
+- **Fastest:** a single image using this visual brief: A message becomes a locked box, crosses the internet, and is opened with the right key at the destination.
 - **Best for saves:** a 5-slide PDF carousel:
-1. MFA is not magic
-2. What MFA stops
-3. How attackers try to bypass it
-4. Safer MFA choices
-5. Your three-point checklist
-- **Most eye-catching:** a 5–8 second looping GIF: A password lock closes, then a notification storm appears; the user rejects it and the attack path fades out.
+1. Encryption, simply explained
+2. Plaintext
+3. Ciphertext
+4. The role of a key
+5. Where you use encryption every day
+- **Most eye-catching:** a 5–8 second looping GIF: A readable message scrambles into unreadable characters and unlocks only with a matching key.
 
 ## Ready-to-personalize LinkedIn caption
 
-MFA protects passwords. It does not automatically protect every session.
+Encryption changes readable information into a form that only the right key can unlock.
 
-Attackers can use fake sign-in pages, MFA fatigue, or stolen browser sessions to get around weak MFA setups. MFA remains essential, but it works best with phishing-resistant methods and sign-in monitoring.
+It protects data when it is being sent and when it is stored. The key is the secret that lets an authorized person turn ciphertext back into readable information.
 
-What to remember: Use an authenticator app or security key, never approve an unexpected prompt, and review unfamiliar sign-ins.
-
-Why this is timely: a recent security story made this concept relevant again. Use the news as supporting context—not as the whole post.
+What to remember: Encryption protects data, but poor key management can still expose it.
 
 What part of this topic would you like me to explain next?
 
-#Cybersecurity #MFA #IdentitySecurity
+#Cybersecurity #Encryption #DataSecurity
 
 ## Optional current-event context
 
-- Protecting Cookies with Device Bound Session Credentials
+- No matching story needed; this is an evergreen learning post.
 
 ## Before publishing
 

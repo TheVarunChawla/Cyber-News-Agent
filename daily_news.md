@@ -1,92 +1,92 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-04 13:34 UTC_
+_Last run: 2026-12-07 10:03 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers
+Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor
 
 Published:
-2026-12-04 12:02 UTC
+2026-12-07 08:28 UTC
 
 Summary:
-A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed.
+Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.
 
-Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors
+Targets of the spear-phishing attacks primarily include government entities, telecommunications
 
 URL:
-https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
+https://thehackernews.com/2026/12/patchwork-hackers-target-123.html
 
 ------------------------------------------------------------
 
 Title:
-Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data
+New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
 
 Published:
-2026-12-04 11:36 UTC
+2026-12-07 06:16 UTC
 
 Summary:
-Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions.
+Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.
 
-The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse.
+A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.
 
-Its
+The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects
 
 URL:
-https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
+https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
 
 ------------------------------------------------------------
 
 Title:
-ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway
+Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
 
 Published:
-2026-12-04 11:01 UTC
+2026-12-07 05:42 UTC
 
 Summary:
-On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down.
+Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.
 
-The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl
+The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication.
+
+At a high level, the issue allows authorization rules on the API to be bypassed,
 
 URL:
-https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
+https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
 
 ------------------------------------------------------------
 
 Title:
-Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns
+OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing
 
 Published:
-2026-12-04 09:56 UTC
+2026-12-05 18:12 UTC
 
 Summary:
-Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027.
+Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.
 
-From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a
+"The weaknesses are in the underlying mathematics and have always existed," the companies said. According to
 
 URL:
-https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
 
 ------------------------------------------------------------
 
 Title:
-New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets
+FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure
 
 Published:
-2026-12-04 07:26 UTC
+2026-12-05 17:28 UTC
 
 Summary:
-An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday.
+Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
 
-The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix.
-
-Zimbra released version 10.1.22 the same day, but the
+The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
 
 URL:
-https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
 
 ------------------------------------------------------------
 
@@ -95,72 +95,72 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-OpenEMR healthcare software bugs exploited for credential theft
+CISA warns of actively exploited Microsoft Azure vulnerability
 
 Published:
-2026-12-04 13:05 UTC
+2026-12-07 09:34 UTC
 
 Summary:
-Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]
+The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/
+https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
 
 ------------------------------------------------------------
 
 Title:
-Hackers now exploiting critical Veeam flaws patched in August
+Microsoft warns of Exchange Server zero-day exploited in attacks
 
 Published:
-2026-12-04 10:50 UTC
+2026-12-07 08:30 UTC
 
 Summary:
-Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security. [...]
+On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/
+https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/
 
 ------------------------------------------------------------
 
 Title:
-Meta faces massive EU fine over Facebook, Instagram scam ads
+ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers
 
 Published:
-2026-12-04 09:44 UTC
+2026-12-06 21:27 UTC
 
 Summary:
-The European Commission warned Meta on Thursday that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect Instagram and Facebook users from millions of scam advertisements with billions of impressions. [...]
+An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/
+https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
 
 ------------------------------------------------------------
 
 Title:
-Woolworths discloses data breach affecting up to 14 million Australians
+Liberty Mutual investigates data breach after hackers email customers
 
 Published:
-2026-12-04 08:38 UTC
+2026-12-06 21:01 UTC
 
 Summary:
-Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]
+Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/
+https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
 
 ------------------------------------------------------------
 
 Title:
-Hackers exploit new Acronis Backup vulnerability in the wild
+Principal Financial Group hit by cyberattack, takes systems offline
 
 Published:
-2026-12-04 07:37 UTC
+2026-12-06 18:36 UTC
 
 Summary:
-Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]
+Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/
+https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/
 
 ------------------------------------------------------------
 
@@ -169,72 +169,30 @@ SOURCE : Cybersecurity Dive
 ============================================================
 
 Title:
-UK to enact ransomware payments ban for public sector and critical infrastructure
+3 ways to rearchitect identity for the agentic era
 
 Published:
-2026-12-03 15:47 UTC
+2026-12-07 10:00 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/3tytE4F2Hg2jaguKL8Tm123QQLI2Ge8VON9kfxpfMic/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BQkdfSlNfYWRqdXN0ZWRfLV8xLmpwZWc=.webp" /></div></figure>The government will also require mandatory reporting of attacks for large and medium-sized businesses.
+AI agents broke traditional identity. Time to shift to continuous visibility and control.
 
 URL:
-https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/
+https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213/
 
 ------------------------------------------------------------
 
 Title:
-Foxconn confirms cyberattack following threat actor breach claim
+Rearchitecting the security data layer: “Feeding the AI machine”
 
 Published:
-2026-12-03 15:24 UTC
+2026-12-07 10:00 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/dyGFr0LUVY4bVwDkVGymjA7bqyF8kvedfXIAbM_sHOo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9FbnBoYXNlX1NoaXBtZW50MDFfMjAyMy0xMS5qcGc=.webp" /></div></figure>The electronics manufacturer said the incident will have no material impact on operations or finances.
+Agentic AI is outpacing legacy SIEMs, pushing security teams to rebuild their data layer from the ground up. Here's what that migration actually takes.
 
 URL:
-https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/
-
-------------------------------------------------------------
-
-Title:
-Cybersecurity experts urge calm as government encryption warnings spark confusion
-
-Published:
-2026-12-03 15:19 UTC
-
-Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/EtpiLUdaLumxbuI6TWrFsO9E1R0Yw4-m2dJbW2HiJHg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTgyMjI2NDUxLmpwZw==.webp" /></div></figure>There is no evidence that AI has cracked modern encryption, experts said, but businesses should move quickly to adopt new algorithms all the same.
-
-URL:
-https://www.cybersecuritydive.com/news/ai-encryption-quantum-nsa-cisa-oncd-cryptography-warnings/876273/
-
-------------------------------------------------------------
-
-Title:
-Attackers use AI to target Linux systems at key firms
-
-Published:
-2026-12-02 16:13 UTC
-
-Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/rKiTE4FL63id-5Or8C3ZzfGDnbHpL5PPSl04d5sGQdg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQ4MzkxMjE2LmpwZw==.webp" /></div></figure>The open-source operating system, which is widespread in critical infrastructure, is facing heightened threats.
-
-URL:
-https://www.cybersecuritydive.com/news/cyberattacks-ai-linux-critical-infrastructure-microsoft/876150/
-
-------------------------------------------------------------
-
-Title:
-Agentic attacks, critical flaws fuel demand for incident response
-
-Published:
-2026-12-02 16:01 UTC
-
-Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/oMiO7cn-S7dKO_1oOhCqov0YSQtLd6TD9e5Z4ggXOvw/g:nowe:8:185/c:4023:2273/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMjIxOS5KUEc=.webp" /></div></figure>Researchers at Palo Alto Networks warn that security teams will need to make structural changes to handle the workload.
-
-URL:
-https://www.cybersecuritydive.com/news/agentic-attacks-critical-flaws-demand-incident-response/876147/
+https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044/
 
 ------------------------------------------------------------
 
@@ -296,6 +254,8 @@ https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-in
 SOURCE : Palo Alto Unit42
 ============================================================
 
+[No articles in the last 48h - showing latest available]
+
 Title:
 The Risk of Consumer-to-Corporate Re-Sent Emails
 
@@ -345,6 +305,8 @@ https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
 SOURCE : Cisco Talos
 ============================================================
 
+[No articles in the last 48h - showing latest available]
+
 Title:
 The Good Chocolate
 
@@ -370,6 +332,20 @@ Talos reconstructed a UAT-10147 operation against a Vietnamese government server
 
 URL:
 https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/
+
+------------------------------------------------------------
+
+Title:
+The times, they are a-changing: A look at evolving third-party testing in the agentic AI era
+
+Published:
+2026-12-01 11:00 UTC
+
+Summary:
+Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.
+
+URL:
+https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/
 
 ------------------------------------------------------------
 
@@ -708,6 +684,8 @@ http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html
 SOURCE : Microsoft Security Blog
 ============================================================
 
+[No articles in the last 48h - showing latest available]
+
 Title:
 What’s new in Microsoft Security: December 2026
 
@@ -735,6 +713,21 @@ The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/02/unpac
 
 URL:
 https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/
+
+------------------------------------------------------------
+
+Title:
+Threat actors use AI-assisted framework to target Linux systems
+
+Published:
+2026-12-01 22:34 UTC
+
+Summary:
+Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/">Threat actors use AI-assisted framework to target Linux systems</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+
+URL:
+https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
 
 ------------------------------------------------------------
 
