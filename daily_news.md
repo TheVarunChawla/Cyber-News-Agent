@@ -1,92 +1,90 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-07 10:03 UTC_
+_Last run: 2026-12-09 13:02 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor
+Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root
 
 Published:
-2026-12-07 08:28 UTC
+2026-12-09 12:40 UTC
 
 Summary:
-Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.
+Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.
 
-Targets of the spear-phishing attacks primarily include government entities, telecommunications
+The escape worked in gVisor's default configuration, and the last fix was shipped last week.
+
+Operators who run untrusted containers on gVisor
 
 URL:
-https://thehackernews.com/2026/12/patchwork-hackers-target-123.html
+https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
 
 ------------------------------------------------------------
 
 Title:
-New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available
+The Top 5 Predictions for AI Penetration Testing in 2027
 
 Published:
-2026-12-07 06:16 UTC
+2026-12-09 11:30 UTC
 
 Summary:
-Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.
-
-A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.
-
-The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects
+For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual
 
 URL:
-https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
+https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html
 
 ------------------------------------------------------------
 
 Title:
-Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned
+Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
 
 Published:
-2026-12-07 05:42 UTC
+2026-12-09 11:26 UTC
 
 Summary:
-Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions.
+A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.
 
-The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication.
-
-At a high level, the issue allows authorization rules on the API to be bypassed,
+The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core
 
 URL:
-https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
+https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
 
 ------------------------------------------------------------
 
 Title:
-OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing
+Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts
 
 Published:
-2026-12-05 18:12 UTC
+2026-12-09 11:07 UTC
 
 Summary:
-Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on.
+Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.
 
-"The weaknesses are in the underlying mathematics and have always existed," the companies said. According to
+"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds
 
 URL:
-https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
+https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html
 
 ------------------------------------------------------------
 
 Title:
-FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure
+IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers
 
 Published:
-2026-12-05 17:28 UTC
+2026-12-09 07:04 UTC
 
 Summary:
-Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today.
+A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.
 
-The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them.
+Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in.
+
+Microsoft fixed the flaw, tracked as
 
 URL:
-https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html
 
 ------------------------------------------------------------
 
@@ -95,72 +93,72 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-CISA warns of actively exploited Microsoft Azure vulnerability
+Microsoft resolves SQL Server issues caused by Windows updates
 
 Published:
-2026-12-07 09:34 UTC
+2026-12-09 11:56 UTC
 
 Summary:
-The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]
+Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/
+https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/
 
 ------------------------------------------------------------
 
 Title:
-Microsoft warns of Exchange Server zero-day exploited in attacks
+Emperador ransomware uses new SystemKiller tool to disable security
 
 Published:
-2026-12-07 08:30 UTC
+2026-12-09 11:00 UTC
 
 Summary:
-On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]
+A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/
+https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/
 
 ------------------------------------------------------------
 
 Title:
-ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers
+Ivanti warns of max-severity ITSM remote code execution flaw
 
 Published:
-2026-12-06 21:27 UTC
+2026-12-09 10:50 UTC
 
 Summary:
-An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to "hack back" and compromise the attacker's environment. [...]
+​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
+https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/
 
 ------------------------------------------------------------
 
 Title:
-Liberty Mutual investigates data breach after hackers email customers
+Microsoft fixes boot issues caused by recent Windows updates
 
 Published:
-2026-12-06 21:01 UTC
+2026-12-09 09:44 UTC
 
 Summary:
-Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]
+Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
+https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/
 
 ------------------------------------------------------------
 
 Title:
-Principal Financial Group hit by cyberattack, takes systems offline
+NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
 
 Published:
-2026-12-06 18:36 UTC
+2026-12-09 09:00 UTC
 
 Summary:
-Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]
+A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/
+https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
 
 ------------------------------------------------------------
 
@@ -169,30 +167,44 @@ SOURCE : Cybersecurity Dive
 ============================================================
 
 Title:
-3 ways to rearchitect identity for the agentic era
+White House pushes regulators to boost voluntary cybersecurity information sharing
 
 Published:
-2026-12-07 10:00 UTC
+2026-12-08 16:27 UTC
 
 Summary:
-AI agents broke traditional identity. Time to shift to continuous visibility and control.
+<figure><div><img src="https://imgproxy.divecdn.com/DdqEFpCeaMtT5w-qT-QRDOwz7tyYWnqBXC3DOvozg8Y/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDk0MzExNDUuanBn.webp" /></div></figure>The government is worried it doesn&rsquo;t know enough about mounting threats &mdash; a problem that could worsen if a key law expires.
 
 URL:
-https://www.cybersecuritydive.com/spons/3-ways-to-rearchitect-identity-for-the-agentic-era/875213/
+https://www.cybersecuritydive.com/news/cybersecurity-information-sharing-white-house-memo-voluntary-regulators/876699/
 
 ------------------------------------------------------------
 
 Title:
-Rearchitecting the security data layer: “Feeding the AI machine”
+AI encryption research spurs government-industry clash over potential restrictions
 
 Published:
-2026-12-07 10:00 UTC
+2026-12-07 15:53 UTC
 
 Summary:
-Agentic AI is outpacing legacy SIEMs, pushing security teams to rebuild their data layer from the ground up. Here's what that migration actually takes.
+<figure><div><img src="https://imgproxy.divecdn.com/SmwLc1BAKpaHVgRGjrKpt_0hM3T_VwiUXOMKRHUUa0o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy00NjYxMDgzOTIuanBn.webp" /></div></figure>Industry heavyweights and independent experts insist research controls would hurt national security.
 
 URL:
-https://www.cybersecuritydive.com/spons/rearchitecting-the-security-data-layer-feeding-the-ai-machine/875044/
+https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/
+
+------------------------------------------------------------
+
+Title:
+Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters
+
+Published:
+2026-12-07 14:24 UTC
+
+Summary:
+<figure><div><img src="https://imgproxy.divecdn.com/_Jl91qpyunJWe-csdceqrcSO_PmI-VBjWQO1KOBqP58/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xOTM3MjY1MDU5LmpwZw==.webp" /></div></figure>Attackers said they stole nearly 3 million patient records spanning 169 gigabytes of data.
+
+URL:
+https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/
 
 ------------------------------------------------------------
 
@@ -254,50 +266,18 @@ https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-in
 SOURCE : Palo Alto Unit42
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-The Risk of Consumer-to-Corporate Re-Sent Emails
+Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference
 
 Published:
-2026-12-03 23:00 UTC
+2026-12-07 23:00 UTC
 
 Summary:
-Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways.
-The post <a href="https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/">The Risk of Consumer-to-Corporate Re-Sent Emails</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators.
+The post <a href="https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/">Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
 
 URL:
-https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/
-
-------------------------------------------------------------
-
-Title:
-Perspectives on the Cryptographic Threat Horizon
-
-Published:
-2026-12-02 23:00 UTC
-
-Summary:
-Quantum readiness requires moving past single-algorithm encryption. With threat actors already preparing, operationalizing crypto-agility is essential.
-The post <a href="https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/">Perspectives on the Cryptographic Threat Horizon</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
-
-URL:
-https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/
-
-------------------------------------------------------------
-
-Title:
-Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems
-
-Published:
-2026-12-02 15:00 UTC
-
-Summary:
-We analyze Neural Override, an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft and SCADA commands.
-The post <a href="https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/">Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
-
-URL:
-https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
+https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/
 
 ------------------------------------------------------------
 
@@ -305,47 +285,18 @@ https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/
 SOURCE : Cisco Talos
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-The Good Chocolate
+Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities
 
 Published:
-2026-12-03 19:00 UTC
+2026-12-08 21:47 UTC
 
 Summary:
-Who can resist skipping straight to the "Good Chocolate" in an advent calendar? Hazel and Nick Biasini show you how to do the same with agentic defense, finding the most practical guardrails and deception tactics that move the needle.
+Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as "critical."
+Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.
 
 URL:
-https://blog.talosintelligence.com/the-good-chocolate/
-
-------------------------------------------------------------
-
-Title:
-Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain
-
-Published:
-2026-12-03 11:00 UTC
-
-Summary:
-Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing the actor’s reconnaissance, credential attacks, and attempts to exploit web applications and ArcGIS services.
-
-URL:
-https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/
-
-------------------------------------------------------------
-
-Title:
-The times, they are a-changing: A look at evolving third-party testing in the agentic AI era
-
-Published:
-2026-12-01 11:00 UTC
-
-Summary:
-Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.
-
-URL:
-https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/
+https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/
 
 ------------------------------------------------------------
 
@@ -684,50 +635,18 @@ http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html
 SOURCE : Microsoft Security Blog
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-What’s new in Microsoft Security: December 2026
+ClickFix campaign targets crypto users with AI coding agent
 
 Published:
-2026-12-03 17:00 UTC
+2026-12-08 19:31 UTC
 
 Summary:
-This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/">What&#8217;s new in Microsoft Security: December 2026</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/">ClickFix campaign targets crypto users with AI coding agent</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/
-
-------------------------------------------------------------
-
-Title:
-Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor
-
-Published:
-2026-12-03 02:34 UTC
-
-Summary:
-Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/">Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
-
-URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/
-
-------------------------------------------------------------
-
-Title:
-Threat actors use AI-assisted framework to target Linux systems
-
-Published:
-2026-12-01 22:34 UTC
-
-Summary:
-Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/">Threat actors use AI-assisted framework to target Linux systems</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
-
-URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/
+https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/
 
 ------------------------------------------------------------
 
