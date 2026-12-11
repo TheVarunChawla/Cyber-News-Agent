@@ -1,90 +1,94 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-09 13:02 UTC_
+_Last run: 2026-12-11 16:41 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root
+Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
 
 Published:
-2026-12-09 12:40 UTC
+2026-12-11 13:37 UTC
 
 Summary:
-Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday.
+Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.
 
-The escape worked in gVisor's default configuration, and the last fix was shipped last week.
+The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots.
 
-Operators who run untrusted containers on gVisor
+The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents
 
 URL:
-https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
+https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
 
 ------------------------------------------------------------
 
 Title:
-The Top 5 Predictions for AI Penetration Testing in 2027
+Inside Pentera Apps: How an AI Agent Reasons Through an Attack
 
 Published:
-2026-12-09 11:30 UTC
+2026-12-11 12:40 UTC
 
 Summary:
-For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual
+Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should.
+
+But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it.
+
+The investigation was part of a 202-minute assessment by Pentera
 
 URL:
-https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html
+https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
 
 ------------------------------------------------------------
 
 Title:
-Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure
+GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
 
 Published:
-2026-12-09 11:26 UTC
+2026-12-11 12:00 UTC
 
 Summary:
-A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure.
+The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.
 
-The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core
+Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review.
+
+That information sat in the company's
 
 URL:
-https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
+https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
 
 ------------------------------------------------------------
 
 Title:
-Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts
+SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
 
 Published:
-2026-12-09 11:07 UTC
+2026-12-11 09:19 UTC
 
 Summary:
-Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts.
+A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.
 
-"The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds
+That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting
 
 URL:
-https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html
+https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
 
 ------------------------------------------------------------
 
 Title:
-IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers
+GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls
 
 Published:
-2026-12-09 07:04 UTC
+2026-12-11 08:13 UTC
 
 Summary:
-A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network.
+GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July.
 
-Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in.
-
-Microsoft fixed the flaw, tracked as
+The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link
 
 URL:
-https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html
+https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html
 
 ------------------------------------------------------------
 
@@ -93,72 +97,72 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-Microsoft resolves SQL Server issues caused by Windows updates
+Telecom is a Production System: Closing the Enterprise Security Blind Spot
 
 Published:
-2026-12-09 11:56 UTC
+2026-12-11 15:01 UTC
 
 Summary:
-Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]
+Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/
+https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/
 
 ------------------------------------------------------------
 
 Title:
-Emperador ransomware uses new SystemKiller tool to disable security
+GitHub says hackers breached 4,300 internal repos in May incident
 
 Published:
-2026-12-09 11:00 UTC
+2026-12-11 10:58 UTC
 
 Summary:
-A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]
+In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/
+https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/
 
 ------------------------------------------------------------
 
 Title:
-Ivanti warns of max-severity ITSM remote code execution flaw
+F5 warns of BIG-IP APM, AI security zero-days exploited in attacks
 
 Published:
-2026-12-09 10:50 UTC
+2026-12-11 09:34 UTC
 
 Summary:
-​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]
+F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/
+https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/
 
 ------------------------------------------------------------
 
 Title:
-Microsoft fixes boot issues caused by recent Windows updates
+Microsoft confirms Windows Hello issues after December updates
 
 Published:
-2026-12-09 09:44 UTC
+2026-12-11 08:23 UTC
 
 Summary:
-Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]
+Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/
+https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/
 
 ------------------------------------------------------------
 
 Title:
-NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
+Hackers reportedly breach US Cyber Command, target Pentagon
 
 Published:
-2026-12-09 09:00 UTC
+2026-12-11 07:04 UTC
 
 Summary:
-A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange email to RD Web Access and Citrix remote access portals. [...]
+Unknown attackers recently breached the US Cyber Command (USCYBERCOM), which coordinates US military cyberspace operations and defends Department of Defense networks. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
+https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/
 
 ------------------------------------------------------------
 
@@ -167,44 +171,44 @@ SOURCE : Cybersecurity Dive
 ============================================================
 
 Title:
-White House pushes regulators to boost voluntary cybersecurity information sharing
+Trump cyber chief pick calls for faster information sharing, stronger federal workforce
 
 Published:
-2026-12-08 16:27 UTC
+2026-12-10 18:42 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/DdqEFpCeaMtT5w-qT-QRDOwz7tyYWnqBXC3DOvozg8Y/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDk0MzExNDUuanBn.webp" /></div></figure>The government is worried it doesn&rsquo;t know enough about mounting threats &mdash; a problem that could worsen if a key law expires.
+<figure><div><img src="https://imgproxy.divecdn.com/OOkxdwfsERWdjdNmVFGdAXAST1-egMO05QkyPQrFkn0/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA5MjEyMDI0LmpwZw==.webp" /></div></figure>Kirsten Davies endorsed a reporting requirement for rogue AI incidents but otherwise made few policy commitments.
 
 URL:
-https://www.cybersecuritydive.com/news/cybersecurity-information-sharing-white-house-memo-voluntary-regulators/876699/
+https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-confirmation-hearing-senate/876994/
 
 ------------------------------------------------------------
 
 Title:
-AI encryption research spurs government-industry clash over potential restrictions
+UK formally links Iran to July industrial device hack
 
 Published:
-2026-12-07 15:53 UTC
+2026-12-09 23:01 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/SmwLc1BAKpaHVgRGjrKpt_0hM3T_VwiUXOMKRHUUa0o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy00NjYxMDgzOTIuanBn.webp" /></div></figure>Industry heavyweights and independent experts insist research controls would hurt national security.
+<figure><div><img src="https://imgproxy.divecdn.com/mK9XjMe3-qehWYJcB5f-VJ5vv9SiEtsFZjOYXqT3y7k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzA4OTU4ODcyLmpwZw==.webp" /></div></figure>Officials also rolled out a long awaited cyber resilience plan to bolster defenses against rising attacks.
 
 URL:
-https://www.cybersecuritydive.com/news/ai-encryption-nsa-security-research-restrictions-proposal/876560/
+https://www.cybersecuritydive.com/news/uk-links-iran-july-industrial-device-hack/876911/
 
 ------------------------------------------------------------
 
 Title:
-Roche investigates suspected cyberattack claimed by emerging group linked to ShinyHunters
+Trump’s national cyber director nominee awaits tough questions
 
 Published:
-2026-12-07 14:24 UTC
+2026-12-09 22:40 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/_Jl91qpyunJWe-csdceqrcSO_PmI-VBjWQO1KOBqP58/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xOTM3MjY1MDU5LmpwZw==.webp" /></div></figure>Attackers said they stole nearly 3 million patient records spanning 169 gigabytes of data.
+<figure><div><img src="https://imgproxy.divecdn.com/a1W__eGCfhoeQXGX9ZU6h51lH7Egtcb6QvEjBjx6S9w/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjY3NzIwMTgzLmpwZw==.webp" /></div></figure>Kirsten Davies will face major challenges if she&rsquo;s confirmed, including developing a coherent AI strategy and repairing relationships with critical infrastructure operators.
 
 URL:
-https://www.cybersecuritydive.com/news/roche-investigates-cyberattack-group-link-ShinyHunters/876535/
+https://www.cybersecuritydive.com/news/national-cyber-director-kirsten-davies-trump-nominee-hearing/876906/
 
 ------------------------------------------------------------
 
@@ -267,17 +271,32 @@ SOURCE : Palo Alto Unit42
 ============================================================
 
 Title:
-Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference
+NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited
 
 Published:
-2026-12-07 23:00 UTC
+2026-12-10 18:07 UTC
 
 Summary:
-Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators.
-The post <a href="https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/">Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance.
+The post <a href="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/">NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
 
 URL:
-https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/
+https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
+
+------------------------------------------------------------
+
+Title:
+How Agentic AI Is Changing the Healthcare Cyberthreat Landscape
+
+Published:
+2026-12-09 17:40 UTC
+
+Summary:
+Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window.
+The post <a href="https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/">How Agentic AI Is Changing the Healthcare Cyberthreat Landscape</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+
+URL:
+https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/
 
 ------------------------------------------------------------
 
@@ -286,17 +305,44 @@ SOURCE : Cisco Talos
 ============================================================
 
 Title:
-Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities
+Microsoft Releases Update to Address CVE-2026-105519
 
 Published:
-2026-12-08 21:47 UTC
+2026-12-11 01:30 UTC
 
 Summary:
-Microsoft has released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products, including 108 that Microsoft marked as "critical."
-Microsoft notes that 2 of the vulnerabilities disclosed this month have been exploited in the wild.
+Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.
 
 URL:
-https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/
+https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/
+
+------------------------------------------------------------
+
+Title:
+Planning for the holidays, and your next cybersecurity event
+
+Published:
+2026-12-10 19:00 UTC
+
+Summary:
+Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.
+
+URL:
+https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
+
+------------------------------------------------------------
+
+Title:
+CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)
+
+Published:
+2026-12-10 00:22 UTC
+
+Summary:
+Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.
+
+URL:
+https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
 
 ------------------------------------------------------------
 
@@ -636,17 +682,17 @@ SOURCE : Microsoft Security Blog
 ============================================================
 
 Title:
-ClickFix campaign targets crypto users with AI coding agent
+From first alert to verified outcome: How to operationalize Microsoft Perception
 
 Published:
-2026-12-08 19:31 UTC
+2026-12-10 20:37 UTC
 
 Summary:
-Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/">ClickFix campaign targets crypto users with AI coding agent</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact.
+The post <a href="https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424">From first alert to verified outcome: How to operationalize Microsoft Perception</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/
+https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424
 
 ------------------------------------------------------------
 
