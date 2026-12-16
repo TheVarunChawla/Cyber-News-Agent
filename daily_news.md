@@ -1,88 +1,96 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-14 15:56 UTC_
+_Last run: 2026-12-16 12:37 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks
+Rebuild the planet
 
 Published:
-2026-12-14 13:16 UTC
+2026-12-16 11:46 UTC
 
 Summary:
-Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.
+For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.
 
-The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of
+I hope I’m not making that mistake again right now.
+
+Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in
 
 URL:
-https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html
+https://thehackernews.com/2026/12/rebuild-planet.html
 
 ------------------------------------------------------------
 
 Title:
-Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS
+GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images
 
 Published:
-2026-12-14 13:16 UTC
+2026-12-16 11:24 UTC
 
 Summary:
-Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.
+GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.
 
-"Zotero-mcp-server" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research
+The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.
+
+"This release addresses the security issue CVE-2026-151084, a vulnerability
 
 URL:
-https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
+https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html
 
 ------------------------------------------------------------
 
 Title:
-Your CI/CD Pipeline Has Production Access. Who Controls It?
+Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts
 
 Published:
-2026-12-14 11:40 UTC
+2026-12-16 10:24 UTC
 
 Summary:
-CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity.
+Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.
 
-A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component
+The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.
+
+"SAP NetWeaver AS ABAP and ABAP
 
 URL:
-https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html
+https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
 
 ------------------------------------------------------------
 
 Title:
-Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows
+New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data
 
 Published:
-2026-12-14 10:59 UTC
+2026-12-16 07:14 UTC
 
 Summary:
-Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend.
+A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.
 
-The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so
+According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The
 
 URL:
-https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html
+https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html
 
 ------------------------------------------------------------
 
 Title:
-Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers
+24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login
 
 Published:
-2026-12-14 10:03 UTC
+2026-12-16 06:26 UTC
 
 Summary:
-Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.
+A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.
 
-"In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)
+Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it "Oracle24Shell".
+
+It lives in XML DB, a built-in part of the database that handles web requests and
 
 URL:
-https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html
+https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html
 
 ------------------------------------------------------------
 
@@ -91,72 +99,72 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-Backup is now a security control: Building the 2027 MSP stack
+Microsoft fixes Windows Hello issues caused by December updates
 
 Published:
-2026-12-14 15:01 UTC
+2026-12-16 10:54 UTC
 
 Summary:
-Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]
+Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/
+https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/
 
 ------------------------------------------------------------
 
 Title:
-Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails
+Allstate blames service disruptions on AI-driven cyberattacks
 
 Published:
-2026-12-14 14:04 UTC
+2026-12-16 09:34 UTC
 
 Summary:
-Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]
+Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on "artificial intelligence-driven cyberattacks." [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/
+https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/
 
 ------------------------------------------------------------
 
 Title:
-Microsoft: Windows Server 2016 reaches end of support next month
+CISA: Ransomware gangs now exploiting VMware auth bypass flaw
 
 Published:
-2026-12-14 12:53 UTC
+2026-12-16 08:29 UTC
 
 Summary:
-Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]
+Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/
+https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/
 
 ------------------------------------------------------------
 
 Title:
-Microsoft says December security updates may fail on some PCs
+Insurance giant MetLife discloses breach of groups benefits portals
 
 Published:
-2026-12-14 11:46 UTC
+2026-12-16 07:19 UTC
 
 Summary:
-Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]
+MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/
+https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/
 
 ------------------------------------------------------------
 
 Title:
-Deloitte discloses data breach affecting employee payroll info
+Hackers breach Redsys payment gateway, 500,000 credit cards exposed
 
 Published:
-2026-12-14 10:40 UTC
+2026-12-15 20:53 UTC
 
 Summary:
-Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]
+Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/
+https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/
 
 ------------------------------------------------------------
 
@@ -165,44 +173,58 @@ SOURCE : Cybersecurity Dive
 ============================================================
 
 Title:
-How integrated risk management builds business resilience
+Multiple ransomware groups hit Microsoft NemesIIS vulnerability
 
 Published:
-2026-12-14 10:00 UTC
+2026-12-15 16:31 UTC
 
 Summary:
-Four ways integrated risk management helps enterprises identify, prioritize and mitigate cyber risk.
+<figure><div><img src="https://imgproxy.divecdn.com/D9r_Ir3ZkhcK-dEud_Btwh0MVd2H6PoIMaHD0DblN9k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xODkwMjQzNTkwX2VYbG1BbkguanBn.webp" /></div></figure>Researchers warn that hackers have deployed Weaxor and Sorry ransomware after exploiting the Microsoft defect.
 
 URL:
-https://www.cybersecuritydive.com/spons/how-integrated-risk-management-builds-business-resilience/876753/
+https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/
 
 ------------------------------------------------------------
 
 Title:
-How to secure AI workloads across devices and the cloud
+US lags behind G7 peers on cyber aid to smaller businesses
 
 Published:
-2026-12-14 10:00 UTC
+2026-12-15 14:40 UTC
 
 Summary:
-As more devices can run AI locally and more tools can route tasks between models, security teams need to account for both where a task starts and where it ends up.
+<figure><div><img src="https://imgproxy.divecdn.com/MGh7VFF14P-PxoYFHlc15rfnMvwnnUGnmvAP9Ru6c0o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjgxNDQwODQzLmpwZw==.webp" /></div></figure>The U.S. stands alone in offering minimal aid. Other countries in the group have done more to protect small and medium-sized firms.
 
 URL:
-https://www.cybersecuritydive.com/spons/how-to-secure-ai-workloads-across-devices-and-the-cloud/876782/
+https://www.cybersecuritydive.com/news/cybersecurity-small-business-support-us-g7/877347/
 
 ------------------------------------------------------------
 
 Title:
-Still using that legacy SIEM? It’s time for a 2027 reality check
+Akira ransomware group disrupted in sweeping global crackdown
 
 Published:
-2026-12-14 10:00 UTC
+2026-12-14 23:54 UTC
 
 Summary:
-Hanging onto a legacy SIEM because &quot;it&rsquo;s too hard to move&quot; is like keeping a rotary phone because you&rsquo;ve already memorized the numbers.
+Authorities seized hundreds of servers, more than $3 million in cryptocurrency and arrested a suspect in Romania.
 
 URL:
-https://www.cybersecuritydive.com/spons/still-using-that-legacy-siem-its-time-for-a-2027-reality-check/875006/
+https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323/
+
+------------------------------------------------------------
+
+Title:
+Principal Financial cyberattack aftermath drags into second week
+
+Published:
+2026-12-14 15:13 UTC
+
+Summary:
+<figure><div><img src="https://imgproxy.divecdn.com/DE5NuYgcbw5hAiTxVwnq07_rR2mVdtShgKO-kakXlVk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcxNjQwMjU5LmpwZw==.webp" /></div></figure>Employees at major companies including American Express and Fidelity National Financial can&rsquo;t access their 401(k) accounts.
+
+URL:
+https://www.cybersecuritydive.com/news/principal-financial-cyberattack-second-week-401k/877211/
 
 ------------------------------------------------------------
 
@@ -264,50 +286,33 @@ https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-in
 SOURCE : Palo Alto Unit42
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)
+Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2
 
 Published:
-2026-12-11 18:38 UTC
+2026-12-15 15:00 UTC
 
 Summary:
-Analysis of Microsoft IIS flaws CVE-2026-142748 (NemesIIS), CVE-2026-145705 (IIS2Bleed) and CVE-2026-105519. Read the analysis and patching guidance.
-The post <a href="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/">NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 12)</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.
+The post <a href="https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/">Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
 
 URL:
-https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/
+https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/
 
 ------------------------------------------------------------
 
 Title:
-How Agentic AI Is Changing the Healthcare Cyberthreat Landscape
+Booba Project: A New Extortion Group Targeting Healthcare
 
 Published:
-2026-12-09 17:40 UTC
+2026-12-14 23:00 UTC
 
 Summary:
-Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window.
-The post <a href="https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/">How Agentic AI Is Changing the Healthcare Cyberthreat Landscape</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+Unit 42 analyzes  a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data.
+The post <a href="https://unit42.paloaltonetworks.com/booba-project-extortion/">Booba Project: A New Extortion Group Targeting Healthcare</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
 
 URL:
-https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/
-
-------------------------------------------------------------
-
-Title:
-Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference
-
-Published:
-2026-12-07 23:00 UTC
-
-Summary:
-Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators.
-The post <a href="https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/">Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
-
-URL:
-https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/
+https://unit42.paloaltonetworks.com/booba-project-extortion/
 
 ------------------------------------------------------------
 
@@ -315,47 +320,17 @@ https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/
 SOURCE : Cisco Talos
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-Microsoft Releases Update to Address CVE-2026-105519
+Bridging PR and cyber research with Blake Thompson Heuer
 
 Published:
-2026-12-11 01:30 UTC
+2026-12-16 11:00 UTC
 
 Summary:
-Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.
+PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.
 
 URL:
-https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/
-
-------------------------------------------------------------
-
-Title:
-Planning for the holidays, and your next cybersecurity event
-
-Published:
-2026-12-10 19:00 UTC
-
-Summary:
-Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.
-
-URL:
-https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/
-
-------------------------------------------------------------
-
-Title:
-CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)
-
-Published:
-2026-12-10 00:22 UTC
-
-Summary:
-Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8th 2026.
-
-URL:
-https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
+https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
 
 ------------------------------------------------------------
 
@@ -363,7 +338,7 @@ https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/
 SOURCE : Microsoft Security Response Center
 ============================================================
 
-[Feed error, no entries returned: <unknown>:125:158: not well-formed (invalid token)]
+[Feed error, no entries returned: <unknown>:178:31: not well-formed (invalid token)]
 
 ============================================================
 SOURCE : Google Security Blog
@@ -694,50 +669,33 @@ http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html
 SOURCE : Microsoft Security Blog
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-Beyond patching: Protecting your business against AI-enabled attacks like ARTEX
+Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026
 
 Published:
-2026-12-12 03:20 UTC
+2026-12-15 19:15 UTC
 
 Summary:
-Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/">Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/">Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/
+https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/
 
 ------------------------------------------------------------
 
 Title:
-Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance
+Agentic offensive framework used in software supply chain attack affecting hundreds
 
 Published:
-2026-12-11 21:40 UTC
+2026-12-14 18:45 UTC
 
 Summary:
-Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/">Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/">Agentic offensive framework used in software supply chain attack affecting hundreds</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/
-
-------------------------------------------------------------
-
-Title:
-ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal
-
-Published:
-2026-12-11 17:00 UTC
-
-Summary:
-To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/">ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
-
-URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/
+https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
 
 ------------------------------------------------------------
 
@@ -746,5 +704,5 @@ FEED ERRORS THIS RUN
 ============================================================
 
 - Trend Micro: text/html; charset=iso-8859-1 is not an XML media type
-- Microsoft Security Response Center: <unknown>:125:158: not well-formed (invalid token)
+- Microsoft Security Response Center: <unknown>:178:31: not well-formed (invalid token)
 
