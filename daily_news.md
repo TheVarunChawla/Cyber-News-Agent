@@ -1,96 +1,97 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-16 12:37 UTC_
+_Last run: 2026-12-18 06:52 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-Rebuild the planet
+Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution
 
 Published:
-2026-12-16 11:46 UTC
+2026-12-18 05:21 UTC
 
 Summary:
-For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it.
+ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
 
-I hope I’m not making that mistake again right now.
+Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.
 
-Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in
+"
 
 URL:
-https://thehackernews.com/2026/12/rebuild-planet.html
+https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
 
 ------------------------------------------------------------
 
 Title:
-GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images
+SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
 
 Published:
-2026-12-16 11:24 UTC
+2026-12-18 05:21 UTC
 
 Summary:
-GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code.
+SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.
 
-The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl.
+The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.
 
-"This release addresses the security issue CVE-2026-151084, a vulnerability
+"The management console REST API of SonicWall SMA 1000 Series appliances
 
 URL:
-https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html
+https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
 
 ------------------------------------------------------------
 
 Title:
-Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts
+Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts
 
 Published:
-2026-12-16 10:24 UTC
+2026-12-18 05:18 UTC
 
 Summary:
-Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis.
+Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.
 
-The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month.
+The vulnerabilities are listed below -
 
-"SAP NetWeaver AS ABAP and ABAP
+
+  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device
 
 URL:
-https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
+https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html
 
 ------------------------------------------------------------
 
 Title:
-New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data
+Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution
 
 Published:
-2026-12-16 07:14 UTC
+2026-12-17 19:48 UTC
 
 Summary:
-A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.
+A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.
 
-According to ESET, the target of the attack was an Israeli construction and device manufacturing company with connections to the defense industry. The
+One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.
+
+The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart
 
 URL:
-https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html
+https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
 
 ------------------------------------------------------------
 
 Title:
-24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login
+ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories
 
 Published:
-2026-12-16 06:26 UTC
+2026-12-17 18:55 UTC
 
 Summary:
-A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database.
+How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.
 
-Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it "Oracle24Shell".
-
-It lives in XML DB, a built-in part of the database that handles web requests and
+What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.
 
 URL:
-https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html
+https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html
 
 ------------------------------------------------------------
 
@@ -99,72 +100,72 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-Microsoft fixes Windows Hello issues caused by December updates
+Booking.com warns of third-party breach exposing ID verification data
 
 Published:
-2026-12-16 10:54 UTC
+2026-12-17 20:19 UTC
 
 Summary:
-Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]
+Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/
+https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/
 
 ------------------------------------------------------------
 
 Title:
-Allstate blames service disruptions on AI-driven cyberattacks
+Redis suffers security breach exposing customer database backups
 
 Published:
-2026-12-16 09:34 UTC
+2026-12-17 19:24 UTC
 
 Summary:
-Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on "artificial intelligence-driven cyberattacks." [...]
+Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/
+https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
 
 ------------------------------------------------------------
 
 Title:
-CISA: Ransomware gangs now exploiting VMware auth bypass flaw
+Germany sends Android device alerts to Keenadu malware victims
 
 Published:
-2026-12-16 08:29 UTC
+2026-12-17 17:32 UTC
 
 Summary:
-Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]
+Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/
+https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/
 
 ------------------------------------------------------------
 
 Title:
-Insurance giant MetLife discloses breach of groups benefits portals
+PHP fixes two critical RCE flaws in Apache mod_php
 
 Published:
-2026-12-16 07:19 UTC
+2026-12-17 16:38 UTC
 
 Summary:
-MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]
+The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/
+https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/
 
 ------------------------------------------------------------
 
 Title:
-Hackers breach Redsys payment gateway, 500,000 credit cards exposed
+FTC seeks $1 billion Google settlement over children’s Gemini privacy
 
 Published:
-2026-12-15 20:53 UTC
+2026-12-17 15:29 UTC
 
 Summary:
-Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]
+The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/
+https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/
 
 ------------------------------------------------------------
 
@@ -173,58 +174,58 @@ SOURCE : Cybersecurity Dive
 ============================================================
 
 Title:
-Multiple ransomware groups hit Microsoft NemesIIS vulnerability
+Hackers breach DOJ emergency alert system with NemesIIS exploit
 
 Published:
-2026-12-15 16:31 UTC
+2026-12-17 16:44 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/D9r_Ir3ZkhcK-dEud_Btwh0MVd2H6PoIMaHD0DblN9k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xODkwMjQzNTkwX2VYbG1BbkguanBn.webp" /></div></figure>Researchers warn that hackers have deployed Weaxor and Sorry ransomware after exploiting the Microsoft defect.
+<figure><div><img src="https://imgproxy.divecdn.com/DgClhMJZo7MLI_KkfhaJH7A-KXc-KkWa5E8cO7XaoC4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ET0pfMl9rb1BpdVBpLmpwZw==.webp" /></div></figure>The department said it disconnected the &ldquo;legacy system&rdquo; but insisted no services were significantly disrupted.
 
 URL:
-https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/
+https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/
 
 ------------------------------------------------------------
 
 Title:
-US lags behind G7 peers on cyber aid to smaller businesses
+Visa, Fiserv react to cyberthreats
 
 Published:
-2026-12-15 14:40 UTC
+2026-12-17 16:00 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/MGh7VFF14P-PxoYFHlc15rfnMvwnnUGnmvAP9Ru6c0o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjgxNDQwODQzLmpwZw==.webp" /></div></figure>The U.S. stands alone in offering minimal aid. Other countries in the group have done more to protect small and medium-sized firms.
+<figure><div><img src="https://imgproxy.divecdn.com/5zfwIL-sEhIxNx6aZuie-g0i3PeDyTFcOks3JdBc4fQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk5MjEwMDcxLmpwZw==.webp" /></div></figure>The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.
 
 URL:
-https://www.cybersecuritydive.com/news/cybersecurity-small-business-support-us-g7/877347/
+https://www.cybersecuritydive.com/news/visa-fiserv-react-to-cyberthreats/877285/
 
 ------------------------------------------------------------
 
 Title:
-Akira ransomware group disrupted in sweeping global crackdown
+‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies
 
 Published:
-2026-12-14 23:54 UTC
+2026-12-16 17:44 UTC
 
 Summary:
-Authorities seized hundreds of servers, more than $3 million in cryptocurrency and arrested a suspect in Romania.
+<figure><div><img src="https://imgproxy.divecdn.com/lxfs1zJVz8s3b4SHVN6cny7lkrXe3Jnr1HuR27unGIo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jaXNhX29mZmljZS5qcGc=.webp" /></div></figure>Hackers breached more than a dozen federal agencies within hours. Congressional Democrats are promising action.
 
 URL:
-https://www.cybersecuritydive.com/news/akira-ransomware-disruption/877323/
+https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/
 
 ------------------------------------------------------------
 
 Title:
-Principal Financial cyberattack aftermath drags into second week
+Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector
 
 Published:
-2026-12-14 15:13 UTC
+2026-12-16 16:37 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/DE5NuYgcbw5hAiTxVwnq07_rR2mVdtShgKO-kakXlVk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjcxNjQwMjU5LmpwZw==.webp" /></div></figure>Employees at major companies including American Express and Fidelity National Financial can&rsquo;t access their 401(k) accounts.
+<figure><div><img src="https://imgproxy.divecdn.com/P03fSw-jIcTQc9rtnjmA1O-hrrHmtcnt5I2eudgBOdw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BbGxzdGF0ZV9zaWduLmpwZw==.webp" /></div></figure>Threat actors used AI-enabled tools to accelerate attacks targeting various financial services companies in recent weeks. 
 
 URL:
-https://www.cybersecuritydive.com/news/principal-financial-cyberattack-second-week-401k/877211/
+https://www.cybersecuritydive.com/news/allstate-metlife-athene-impacted-attacks-insurance/886048/
 
 ------------------------------------------------------------
 
@@ -287,38 +288,37 @@ SOURCE : Palo Alto Unit42
 ============================================================
 
 Title:
-Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2
+The Future of OAuth Threats
 
 Published:
-2026-12-15 15:00 UTC
+2026-12-16 23:00 UTC
 
 Summary:
-Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.
-The post <a href="https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/">Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent.
+The post <a href="https://unit42.paloaltonetworks.com/future-of-oauth-threats/">The Future of OAuth Threats</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
 
 URL:
-https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/
-
-------------------------------------------------------------
-
-Title:
-Booba Project: A New Extortion Group Targeting Healthcare
-
-Published:
-2026-12-14 23:00 UTC
-
-Summary:
-Unit 42 analyzes  a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data.
-The post <a href="https://unit42.paloaltonetworks.com/booba-project-extortion/">Booba Project: A New Extortion Group Targeting Healthcare</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
-
-URL:
-https://unit42.paloaltonetworks.com/booba-project-extortion/
+https://unit42.paloaltonetworks.com/future-of-oauth-threats/
 
 ------------------------------------------------------------
 
 ============================================================
 SOURCE : Cisco Talos
 ============================================================
+
+Title:
+Pour one out for our incident response friends
+
+Published:
+2026-12-17 19:00 UTC
+
+Summary:
+In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.
+
+URL:
+https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/
+
+------------------------------------------------------------
 
 Title:
 Bridging PR and cyber research with Blake Thompson Heuer
@@ -338,7 +338,7 @@ https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-tho
 SOURCE : Microsoft Security Response Center
 ============================================================
 
-[Feed error, no entries returned: <unknown>:178:31: not well-formed (invalid token)]
+[Feed error, no entries returned: <unknown>:125:158: not well-formed (invalid token)]
 
 ============================================================
 SOURCE : Google Security Blog
@@ -670,32 +670,17 @@ SOURCE : Microsoft Security Blog
 ============================================================
 
 Title:
-Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026
+How Project Hyenas found a missing reference in ksmbd
 
 Published:
-2026-12-15 19:15 UTC
+2026-12-17 21:07 UTC
 
 Summary:
-Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/">Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/">How Project Hyenas found a missing reference in ksmbd</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/
-
-------------------------------------------------------------
-
-Title:
-Agentic offensive framework used in software supply chain attack affecting hundreds
-
-Published:
-2026-12-14 18:45 UTC
-
-Summary:
-Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/">Agentic offensive framework used in software supply chain attack affecting hundreds</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
-
-URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/
+https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/
 
 ------------------------------------------------------------
 
@@ -704,5 +689,5 @@ FEED ERRORS THIS RUN
 ============================================================
 
 - Trend Micro: text/html; charset=iso-8859-1 is not an XML media type
-- Microsoft Security Response Center: <unknown>:178:31: not well-formed (invalid token)
+- Microsoft Security Response Center: <unknown>:125:158: not well-formed (invalid token)
 
