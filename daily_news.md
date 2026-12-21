@@ -1,97 +1,62 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-18 06:52 UTC_
+_Last run: 2026-12-21 07:29 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
+[No articles in the last 48h - showing latest available]
+
 Title:
-Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution
+Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
 
 Published:
-2026-12-18 05:21 UTC
+2026-12-19 07:23 UTC
 
 Summary:
-ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
+A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.
 
-Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.
+The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.
 
-"
+A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the
 
 URL:
-https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
+https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
 
 ------------------------------------------------------------
 
 Title:
-SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability
+Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
 
 Published:
-2026-12-18 05:21 UTC
+2026-12-19 06:57 UTC
 
 Summary:
-SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.
+Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.
 
-The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.
+"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said.
 
-"The management console REST API of SonicWall SMA 1000 Series appliances
+The company has described Interests as
 
 URL:
-https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
+https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html
 
 ------------------------------------------------------------
 
 Title:
-Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts
+Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
 
 Published:
-2026-12-18 05:18 UTC
+2026-12-19 06:49 UTC
 
 Summary:
-Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system.
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
 
-The vulnerabilities are listed below -
-
-
-  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device
+The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux
 
 URL:
-https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html
-
-------------------------------------------------------------
-
-Title:
-Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution
-
-Published:
-2026-12-17 19:48 UTC
-
-Summary:
-A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.
-
-One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.
-
-The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart
-
-URL:
-https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
-
-------------------------------------------------------------
-
-Title:
-ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories
-
-Published:
-2026-12-17 18:55 UTC
-
-Summary:
-How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.
-
-What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.
-
-URL:
-https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html
+https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
 
 ------------------------------------------------------------
 
@@ -100,72 +65,58 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-Booking.com warns of third-party breach exposing ID verification data
+Critical Keycloak flaw reportedly exploited to hijack accounts
 
 Published:
-2026-12-17 20:19 UTC
+2026-12-21 03:53 UTC
 
 Summary:
-Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]
+A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/
+https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/
 
 ------------------------------------------------------------
 
 Title:
-Redis suffers security breach exposing customer database backups
+Hacker sentenced for Russian-backed attacks on U.S. energy sector
 
 Published:
-2026-12-17 19:24 UTC
+2026-12-20 15:26 UTC
 
 Summary:
-Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]
+A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
+https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/
 
 ------------------------------------------------------------
 
 Title:
-Germany sends Android device alerts to Keenadu malware victims
+Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
 
 Published:
-2026-12-17 17:32 UTC
+2026-12-19 15:26 UTC
 
 Summary:
-Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]
+Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/
+https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/
 
 ------------------------------------------------------------
 
 Title:
-PHP fixes two critical RCE flaws in Apache mod_php
+Konami breach impacts up to 2.24 million accounts dating back to 2003
 
 Published:
-2026-12-17 16:38 UTC
+2026-12-19 15:17 UTC
 
 Summary:
-The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]
+Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/
-
-------------------------------------------------------------
-
-Title:
-FTC seeks $1 billion Google settlement over children’s Gemini privacy
-
-Published:
-2026-12-17 15:29 UTC
-
-Summary:
-The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]
-
-URL:
-https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/
+https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/
 
 ------------------------------------------------------------
 
@@ -173,59 +124,47 @@ https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settle
 SOURCE : Cybersecurity Dive
 ============================================================
 
+[No articles in the last 48h - showing latest available]
+
 Title:
-Hackers breach DOJ emergency alert system with NemesIIS exploit
+Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure
 
 Published:
-2026-12-17 16:44 UTC
+2026-12-18 16:04 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/DgClhMJZo7MLI_KkfhaJH7A-KXc-KkWa5E8cO7XaoC4/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ET0pfMl9rb1BpdVBpLmpwZw==.webp" /></div></figure>The department said it disconnected the &ldquo;legacy system&rdquo; but insisted no services were significantly disrupted.
+<figure><div><img src="https://imgproxy.divecdn.com/AAmsBWQU3ikyixhmMKlbKvK4eLhEO_to4ORKOmqtZgk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTgwNzk1NzE1LmpwZw==.webp" /></div></figure>Researchers warn that exploitation can trigger a full system compromise and spread the impact to other connected systems.
 
 URL:
-https://www.cybersecuritydive.com/news/justice-department-cyberattack-emergency-alert-system-nemesiis/886163/
+https://www.cybersecuritydive.com/news/attackers-exploit-sap-netweaver-vulnerability-weeks-disclosure/886305/
 
 ------------------------------------------------------------
 
 Title:
-Visa, Fiserv react to cyberthreats
+AI-enabled attacks top of mind for the Fed: Bowman
 
 Published:
-2026-12-17 16:00 UTC
+2026-12-18 15:57 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/5zfwIL-sEhIxNx6aZuie-g0i3PeDyTFcOks3JdBc4fQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk5MjEwMDcxLmpwZw==.webp" /></div></figure>The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.
+<figure><div><img src="https://imgproxy.divecdn.com/Sx6OAt00s2rECtJqCTTh2Mc9ByPg_ibv3lfodTC_v9k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS81NDE1OTgzNDM0OV82MjUxOGY0MTM5X2tfMS5qcGc=.webp" /></div></figure>Regulators are working together and with the intelligence community, and are sharing information with banks as it&rsquo;s received to bolster banks&rsquo; own cyber resilience plans, she said.
 
 URL:
-https://www.cybersecuritydive.com/news/visa-fiserv-react-to-cyberthreats/877285/
+https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/
 
 ------------------------------------------------------------
 
 Title:
-‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies
+US government agencies are failing to prevent hackers from impersonating them
 
 Published:
-2026-12-16 17:44 UTC
+2026-12-18 14:00 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/lxfs1zJVz8s3b4SHVN6cny7lkrXe3Jnr1HuR27unGIo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9jaXNhX29mZmljZS5qcGc=.webp" /></div></figure>Hackers breached more than a dozen federal agencies within hours. Congressional Democrats are promising action.
+<figure><div><img src="https://imgproxy.divecdn.com/TfJ2jJ7INE9OAa-f-jSszjF46FUK30Q95KvHlRWiREU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTc1NTEyNzUuanBn.webp" /></div></figure>A simple technology can block email-spoofing attacks. Many agencies, including some with national-security roles, aren&rsquo;t consistently using it.
 
 URL:
-https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/
-
-------------------------------------------------------------
-
-Title:
-Allstate, MetLife, Athene all impacted by wave of attacks targeting insurance sector
-
-Published:
-2026-12-16 16:37 UTC
-
-Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/P03fSw-jIcTQc9rtnjmA1O-hrrHmtcnt5I2eudgBOdw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BbGxzdGF0ZV9zaWduLmpwZw==.webp" /></div></figure>Threat actors used AI-enabled tools to accelerate attacks targeting various financial services companies in recent weeks. 
-
-URL:
-https://www.cybersecuritydive.com/news/allstate-metlife-athene-impacted-attacks-insurance/886048/
+https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/
 
 ------------------------------------------------------------
 
@@ -287,6 +226,23 @@ https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-in
 SOURCE : Palo Alto Unit42
 ============================================================
 
+[No articles in the last 48h - showing latest available]
+
+Title:
+The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement
+
+Published:
+2026-12-18 15:00 UTC
+
+Summary:
+Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them.
+The post <a href="https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/">The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+
+URL:
+https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/
+
+------------------------------------------------------------
+
 Title:
 The Future of OAuth Threats
 
@@ -302,9 +258,26 @@ https://unit42.paloaltonetworks.com/future-of-oauth-threats/
 
 ------------------------------------------------------------
 
+Title:
+Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2
+
+Published:
+2026-12-15 15:00 UTC
+
+Summary:
+Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.
+The post <a href="https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/">Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+
+URL:
+https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/
+
+------------------------------------------------------------
+
 ============================================================
 SOURCE : Cisco Talos
 ============================================================
+
+[No articles in the last 48h - showing latest available]
 
 Title:
 Pour one out for our incident response friends
@@ -331,6 +304,20 @@ PR Manager Blake Thompson Heuer explores the essential partnership between cyber
 
 URL:
 https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/
+
+------------------------------------------------------------
+
+Title:
+Microsoft Releases Update to Address CVE-2026-105519
+
+Published:
+2026-12-11 01:30 UTC
+
+Summary:
+Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.
+
+URL:
+https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/
 
 ------------------------------------------------------------
 
@@ -668,6 +655,38 @@ http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html
 ============================================================
 SOURCE : Microsoft Security Blog
 ============================================================
+
+[No articles in the last 48h - showing latest available]
+
+Title:
+Accelerating the transition to stronger cryptography
+
+Published:
+2026-12-18 17:00 UTC
+
+Summary:
+The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">Accelerating the transition to stronger cryptography</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+
+URL:
+https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
+
+------------------------------------------------------------
+
+Title:
+MDASH helps teams strengthen cryptography in source code
+
+Published:
+2026-12-18 17:00 UTC
+
+Summary:
+New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/">MDASH helps teams strengthen cryptography in source code</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+
+URL:
+https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/
+
+------------------------------------------------------------
 
 Title:
 How Project Hyenas found a missing reference in ksmbd
