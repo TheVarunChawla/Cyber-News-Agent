@@ -1,62 +1,90 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-21 07:29 UTC_
+_Last run: 2026-12-23 07:29 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
+Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes
 
 Published:
-2026-12-19 07:23 UTC
+2026-12-22 17:42 UTC
 
 Summary:
-A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.
+The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.
 
-The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.
+The attacker got in late last week and moved through internal systems for 32 hours before being cut off.
 
-A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the
+The attacker also read or
 
 URL:
-https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
+https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
 
 ------------------------------------------------------------
 
 Title:
-Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
+New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA
 
 Published:
-2026-12-19 06:57 UTC
+2026-12-22 17:31 UTC
 
 Summary:
-Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.
+Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.
 
-"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said.
-
-The company has described Interests as
+The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure
 
 URL:
-https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html
+https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html
 
 ------------------------------------------------------------
 
 Title:
-Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
+Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials
 
 Published:
-2026-12-19 06:49 UTC
+2026-12-22 14:53 UTC
 
 Summary:
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.
+Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. 
 
-The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux
+According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release
 
 URL:
-https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
+
+------------------------------------------------------------
+
+Title:
+Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities
+
+Published:
+2026-12-22 12:01 UTC
+
+Summary:
+Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.
+
+Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5.
+
+"Like previous models, Opus 5.6 and Sonnet 5.6
+
+URL:
+https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
+
+------------------------------------------------------------
+
+Title:
+Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym
+
+Published:
+2026-12-22 12:00 UTC
+
+Summary:
+Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.
+
+URL:
+https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html
 
 ------------------------------------------------------------
 
@@ -65,58 +93,72 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-Critical Keycloak flaw reportedly exploited to hijack accounts
+Insurance giant Sompo warns of breach exposing 27.6 million records
 
 Published:
-2026-12-21 03:53 UTC
+2026-12-22 22:32 UTC
 
 Summary:
-A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]
+Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/
+https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/
 
 ------------------------------------------------------------
 
 Title:
-Hacker sentenced for Russian-backed attacks on U.S. energy sector
+Hackers breach Microsoft Cloud Partner environments at Dicker Data
 
 Published:
-2026-12-20 15:26 UTC
+2026-12-22 21:25 UTC
 
 Summary:
-A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]
+Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/
+https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/
 
 ------------------------------------------------------------
 
 Title:
-Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware
+German police investigate teen behind AI-built Prime Market drug platform
 
 Published:
-2026-12-19 15:26 UTC
+2026-12-22 18:50 UTC
 
 Summary:
-Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]
+German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/
+https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/
 
 ------------------------------------------------------------
 
 Title:
-Konami breach impacts up to 2.24 million accounts dating back to 2003
+Vercel removes 9,100 malicious AI skills stealing Windows credentials
 
 Published:
-2026-12-19 15:17 UTC
+2026-12-22 16:32 UTC
 
 Summary:
-Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]
+Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/
+https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/
+
+------------------------------------------------------------
+
+Title:
+USPS confirms cyberattack after 'The Cabal' claims data theft
+
+Published:
+2026-12-22 15:36 UTC
+
+Summary:
+The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]
+
+URL:
+https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/
 
 ------------------------------------------------------------
 
@@ -124,47 +166,59 @@ https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-m
 SOURCE : Cybersecurity Dive
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-Attackers exploit SAP NetWeaver vulnerability within weeks of disclosure
+Enterprises find technical debt lurking in AI-generated code
 
 Published:
-2026-12-18 16:04 UTC
+2026-12-22 16:00 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/AAmsBWQU3ikyixhmMKlbKvK4eLhEO_to4ORKOmqtZgk/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTgwNzk1NzE1LmpwZw==.webp" /></div></figure>Researchers warn that exploitation can trigger a full system compromise and spread the impact to other connected systems.
+Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian.
 
 URL:
-https://www.cybersecuritydive.com/news/attackers-exploit-sap-netweaver-vulnerability-weeks-disclosure/886305/
+https://www.cybersecuritydive.com/news/enterprises-technical-debt-generated-code/886575/
 
 ------------------------------------------------------------
 
 Title:
-AI-enabled attacks top of mind for the Fed: Bowman
+Senate leaves Trump’s cyber posts unfilled, prolonging leadership void at perilous moment
 
 Published:
-2026-12-18 15:57 UTC
+2026-12-22 15:15 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/Sx6OAt00s2rECtJqCTTh2Mc9ByPg_ibv3lfodTC_v9k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS81NDE1OTgzNDM0OV82MjUxOGY0MTM5X2tfMS5qcGc=.webp" /></div></figure>Regulators are working together and with the intelligence community, and are sharing information with banks as it&rsquo;s received to bolster banks&rsquo; own cyber resilience plans, she said.
+<figure><div><img src="https://imgproxy.divecdn.com/PBwXN9a9bV30AnuJsKfSwUcYMaPLkDM9I8soyxivxok/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yNTU2Njc4XzU1WGIwa2suanBn.webp" /></div></figure>Experts urged the president to pick mainstream nominees with broader support.
 
 URL:
-https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/
+https://www.cybersecuritydive.com/news/trump-cyber-nominees-senate-white-house-leadership-void/886549/
 
 ------------------------------------------------------------
 
 Title:
-US government agencies are failing to prevent hackers from impersonating them
+SonicWall flags attempted exploitation of critical SMA 1000 flaw
 
 Published:
-2026-12-18 14:00 UTC
+2026-12-21 15:36 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/TfJ2jJ7INE9OAa-f-jSszjF46FUK30Q95KvHlRWiREU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTc1NTEyNzUuanBn.webp" /></div></figure>A simple technology can block email-spoofing attacks. Many agencies, including some with national-security roles, aren&rsquo;t consistently using it.
+Exploitation, which hasn&rsquo;t been confirmed in customer environments, can allow attackers to read configurations and change security settings.
 
 URL:
-https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/
+https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/
+
+------------------------------------------------------------
+
+Title:
+Senators press regulators on banks’ cyber preparedness
+
+Published:
+2026-12-21 15:22 UTC
+
+Summary:
+<figure><div><img src="https://imgproxy.divecdn.com/1hbEkwR1uiSLcgb7DLfW3ZSD147pUFhCYdRK7feo2N8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzEwMDU3MjY3LmpwZw==.webp" /></div></figure>Sen. Mark Warner prodded the heads of the banking agencies to come up with a new quantum-readiness timeline, noting small and midsize banks may need assistance in that endeavor.
+
+URL:
+https://www.cybersecuritydive.com/news/senators-press-regulators-on-banks-cyber-preparedness/886304/
 
 ------------------------------------------------------------
 
@@ -226,50 +280,33 @@ https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-in
 SOURCE : Palo Alto Unit42
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement
+A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127
 
 Published:
-2026-12-18 15:00 UTC
+2026-12-22 23:00 UTC
 
 Summary:
-Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them.
-The post <a href="https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/">The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers.
+The post <a href="https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/">A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
 
 URL:
-https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/
+https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/
 
 ------------------------------------------------------------
 
 Title:
-The Future of OAuth Threats
+Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks
 
 Published:
-2026-12-16 23:00 UTC
+2026-12-21 22:15 UTC
 
 Summary:
-Static OAuth tokens leave AI agents vulnerable to prompt injection hijacks. Read Unit 42’s analysis on securing workflows by verifying execution intent.
-The post <a href="https://unit42.paloaltonetworks.com/future-of-oauth-threats/">The Future of OAuth Threats</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.
+The post <a href="https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/">Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
 
 URL:
-https://unit42.paloaltonetworks.com/future-of-oauth-threats/
-
-------------------------------------------------------------
-
-Title:
-Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2
-
-Published:
-2026-12-15 15:00 UTC
-
-Summary:
-Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory.
-The post <a href="https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/">Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
-
-URL:
-https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/
+https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/
 
 ------------------------------------------------------------
 
@@ -656,50 +693,63 @@ http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html
 SOURCE : Microsoft Security Blog
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-Accelerating the transition to stronger cryptography
+Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access
 
 Published:
-2026-12-18 17:00 UTC
+2026-12-23 03:35 UTC
 
 Summary:
-The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">Accelerating the transition to stronger cryptography</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/">Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/
+https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
 
 ------------------------------------------------------------
 
 Title:
-MDASH helps teams strengthen cryptography in source code
+Defending against a critical JSON.parse vulnerability in Node.js
 
 Published:
-2026-12-18 17:00 UTC
+2026-12-23 02:43 UTC
 
 Summary:
-New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/">MDASH helps teams strengthen cryptography in source code</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/">Defending against a critical JSON.parse vulnerability in Node.js</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/
+https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/
 
 ------------------------------------------------------------
 
 Title:
-How Project Hyenas found a missing reference in ksmbd
+Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX
 
 Published:
-2026-12-17 21:07 UTC
+2026-12-22 02:00 UTC
 
 Summary:
-Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/">How Project Hyenas found a missing reference in ksmbd</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/">Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/
+https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/
+
+------------------------------------------------------------
+
+Title:
+Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks
+
+Published:
+2026-12-21 16:48 UTC
+
+Summary:
+CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/">Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+
+URL:
+https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/
 
 ------------------------------------------------------------
 
