@@ -227,6 +227,10 @@
     {
       "date": "2026-12-23",
       "slug": "siem-explained"
+    },
+    {
+      "date": "2026-12-25",
+      "slug": "zero-trust"
     }
   ]
 }

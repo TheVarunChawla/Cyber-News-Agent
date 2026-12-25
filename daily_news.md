@@ -1,90 +1,88 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-23 07:29 UTC_
+_Last run: 2026-12-25 07:48 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes
+iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap
 
 Published:
-2026-12-22 17:42 UTC
+2026-12-25 06:53 UTC
 
 Summary:
-The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.
+A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
 
-The attacker got in late last week and moved through internal systems for 32 hours before being cut off.
+Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
 
-The attacker also read or
+Research by the
 
 URL:
-https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
 
 ------------------------------------------------------------
 
 Title:
-New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA
+Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL
 
 Published:
-2026-12-22 17:31 UTC
+2026-12-25 06:09 UTC
 
 Summary:
-Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.
-
-The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure
+A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI
 
 URL:
-https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html
+https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
 
 ------------------------------------------------------------
 
 Title:
-Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials
+Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
 
 Published:
-2026-12-22 14:53 UTC
+2026-12-25 05:46 UTC
 
 Summary:
-Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. 
+Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.
 
-According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release
+The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job
 
 URL:
-https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
+https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
 
 ------------------------------------------------------------
 
 Title:
-Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities
+PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
 
 Published:
-2026-12-22 12:01 UTC
+2026-12-24 16:02 UTC
 
 Summary:
-Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.
+PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.
 
-Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5.
-
-"Like previous models, Opus 5.6 and Sonnet 5.6
+The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about
 
 URL:
-https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
+https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
 
 ------------------------------------------------------------
 
 Title:
-Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym
+Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals
 
 Published:
-2026-12-22 12:00 UTC
+2026-12-24 14:09 UTC
 
 Summary:
-Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.
+The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.
+
+Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility
 
 URL:
-https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html
+https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html
 
 ------------------------------------------------------------
 
@@ -93,72 +91,72 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-Insurance giant Sompo warns of breach exposing 27.6 million records
+Singapore healthcare data breach impacts 1.1 million people
 
 Published:
-2026-12-22 22:32 UTC
+2026-12-24 20:35 UTC
 
 Summary:
-Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]
+Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/
+https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
 
 ------------------------------------------------------------
 
 Title:
-Hackers breach Microsoft Cloud Partner environments at Dicker Data
+KFC Japan warns of data breach affecting up to 17.45 million customers
 
 Published:
-2026-12-22 21:25 UTC
+2026-12-24 14:00 UTC
 
 Summary:
-Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]
+KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/
+https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
 
 ------------------------------------------------------------
 
 Title:
-German police investigate teen behind AI-built Prime Market drug platform
+PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
 
 Published:
-2026-12-22 18:50 UTC
+2026-12-24 13:02 UTC
 
 Summary:
-German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]
+Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/
+https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
 
 ------------------------------------------------------------
 
 Title:
-Vercel removes 9,100 malicious AI skills stealing Windows credentials
+Microsoft shares mitigations for unpatched Windows SMB flaw
 
 Published:
-2026-12-22 16:32 UTC
+2026-12-24 10:50 UTC
 
 Summary:
-Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]
+Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/
+https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/
 
 ------------------------------------------------------------
 
 Title:
-USPS confirms cyberattack after 'The Cabal' claims data theft
+MongoDB warns of critical flaw enabling admin password resets
 
 Published:
-2026-12-22 15:36 UTC
+2026-12-24 09:49 UTC
 
 Summary:
-The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]
+MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/
+https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/
 
 ------------------------------------------------------------
 
@@ -167,58 +165,16 @@ SOURCE : Cybersecurity Dive
 ============================================================
 
 Title:
-Enterprises find technical debt lurking in AI-generated code
+Orlando Health reports cyber incident disrupting phones, IT systems
 
 Published:
-2026-12-22 16:00 UTC
+2026-12-23 16:00 UTC
 
 Summary:
-Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian.
+<figure><div><img src="https://imgproxy.divecdn.com/Q4lJFSprRdSMyvyexu4FdXmFyHUyai9o-c4bjJa9-2o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAxNjMwMDk4LmpwZw==.webp" /></div></figure>Orlando Health, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.
 
 URL:
-https://www.cybersecuritydive.com/news/enterprises-technical-debt-generated-code/886575/
-
-------------------------------------------------------------
-
-Title:
-Senate leaves Trump’s cyber posts unfilled, prolonging leadership void at perilous moment
-
-Published:
-2026-12-22 15:15 UTC
-
-Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/PBwXN9a9bV30AnuJsKfSwUcYMaPLkDM9I8soyxivxok/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yNTU2Njc4XzU1WGIwa2suanBn.webp" /></div></figure>Experts urged the president to pick mainstream nominees with broader support.
-
-URL:
-https://www.cybersecuritydive.com/news/trump-cyber-nominees-senate-white-house-leadership-void/886549/
-
-------------------------------------------------------------
-
-Title:
-SonicWall flags attempted exploitation of critical SMA 1000 flaw
-
-Published:
-2026-12-21 15:36 UTC
-
-Summary:
-Exploitation, which hasn&rsquo;t been confirmed in customer environments, can allow attackers to read configurations and change security settings.
-
-URL:
-https://www.cybersecuritydive.com/news/sonicwall-critical-flaw-sma-1000-exploitation/886429/
-
-------------------------------------------------------------
-
-Title:
-Senators press regulators on banks’ cyber preparedness
-
-Published:
-2026-12-21 15:22 UTC
-
-Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/1hbEkwR1uiSLcgb7DLfW3ZSD147pUFhCYdRK7feo2N8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzEwMDU3MjY3LmpwZw==.webp" /></div></figure>Sen. Mark Warner prodded the heads of the banking agencies to come up with a new quantum-readiness timeline, noting small and midsize banks may need assistance in that endeavor.
-
-URL:
-https://www.cybersecuritydive.com/news/senators-press-regulators-on-banks-cyber-preparedness/886304/
+https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/
 
 ------------------------------------------------------------
 
@@ -281,32 +237,17 @@ SOURCE : Palo Alto Unit42
 ============================================================
 
 Title:
-A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127
+2026 Wrapped: Unit 42 Insights Edition
 
 Published:
-2026-12-22 23:00 UTC
+2026-12-23 23:00 UTC
 
 Summary:
-Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers.
-The post <a href="https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/">A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. 
+The post <a href="https://unit42.paloaltonetworks.com/2026-insights-wrapped/">2026 Wrapped: Unit 42 Insights Edition</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
 
 URL:
-https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/
-
-------------------------------------------------------------
-
-Title:
-Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks
-
-Published:
-2026-12-21 22:15 UTC
-
-Summary:
-We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.
-The post <a href="https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/">Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
-
-URL:
-https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/
+https://unit42.paloaltonetworks.com/2026-insights-wrapped/
 
 ------------------------------------------------------------
 
@@ -694,62 +635,17 @@ SOURCE : Microsoft Security Blog
 ============================================================
 
 Title:
-Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access
+Behind the prompts: What agentic attackers’ own conversations reveal
 
 Published:
-2026-12-23 03:35 UTC
+2026-12-23 22:22 UTC
 
 Summary:
-Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/">Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/">Behind the prompts: What agentic attackers’ own conversations reveal</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
-
-------------------------------------------------------------
-
-Title:
-Defending against a critical JSON.parse vulnerability in Node.js
-
-Published:
-2026-12-23 02:43 UTC
-
-Summary:
-CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/">Defending against a critical JSON.parse vulnerability in Node.js</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
-
-URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/
-
-------------------------------------------------------------
-
-Title:
-Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX
-
-Published:
-2026-12-22 02:00 UTC
-
-Summary:
-Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/">Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
-
-URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/
-
-------------------------------------------------------------
-
-Title:
-Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks
-
-Published:
-2026-12-21 16:48 UTC
-
-Summary:
-CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/">Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
-
-URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/
+https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
 
 ------------------------------------------------------------
 
