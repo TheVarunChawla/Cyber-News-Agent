@@ -1,6 +1,6 @@
 # LinkedIn Content Queue
 
-_Generated: 2026-12-25 07:48 UTC_
+_Generated: 2026-12-28 08:26 UTC_
 
 ## This post's topic
 
@@ -27,13 +27,15 @@ Instead of assuming someone is safe because they are inside the network, Zero Tr
 
 What to remember: Start small: strong identity controls, least privilege, and device checks are practical Zero Trust steps.
 
+Why this is timely: a recent security story made this concept relevant again. Use the news as supporting context—not as the whole post.
+
 What part of this topic would you like me to explain next?
 
 #Cybersecurity #ZeroTrust #IdentitySecurity
 
 ## Optional current-event context
 
-- No matching story needed; this is an evergreen learning post.
+- Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access
 
 ## Before publishing
 

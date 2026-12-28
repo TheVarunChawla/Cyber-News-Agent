@@ -1,88 +1,92 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-25 07:48 UTC_
+_Last run: 2026-12-28 08:26 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap
+Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups
 
 Published:
-2026-12-25 06:53 UTC
+2026-12-28 05:46 UTC
 
 Summary:
-A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday.
+A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.
 
-Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception.
-
-Research by the
+The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw
 
 URL:
-https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html
+https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
 
 ------------------------------------------------------------
 
 Title:
-Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL
+Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
 
 Published:
-2026-12-25 06:09 UTC
+2026-12-28 04:34 UTC
 
 Summary:
-A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI
+An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.
+
+The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,
 
 URL:
-https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html
+https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
 
 ------------------------------------------------------------
 
 Title:
-Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian
+Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
 
 Published:
-2026-12-25 05:46 UTC
+2026-12-28 04:16 UTC
 
 Summary:
-Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges.
+A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.
 
-The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job
+The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.
+
+The vulnerability, tracked as
 
 URL:
-https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html
+https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
 
 ------------------------------------------------------------
 
 Title:
-PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers
+Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public
 
 Published:
-2026-12-24 16:02 UTC
+2026-12-28 03:49 UTC
 
 Summary:
-PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks.
+Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.
 
-The software company said it has received confidential briefings from security intelligence groups and Anthropic's security research lab about
+HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can
 
 URL:
-https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html
+https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html
 
 ------------------------------------------------------------
 
 Title:
-Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals
+Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks
 
 Published:
-2026-12-24 14:09 UTC
+2026-12-28 03:04 UTC
 
 Summary:
-The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries.
+Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.
 
-Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility
+The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.
+
+The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the
 
 URL:
-https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html
+https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html
 
 ------------------------------------------------------------
 
@@ -91,78 +95,80 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-Singapore healthcare data breach impacts 1.1 million people
+Vodafone data breach exposes banking details of some UK customers
 
 Published:
-2026-12-24 20:35 UTC
+2026-12-27 16:40 UTC
 
 Summary:
-Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]
+Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
+https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/
 
 ------------------------------------------------------------
 
 Title:
-KFC Japan warns of data breach affecting up to 17.45 million customers
+Rogers warns of data breach impacting internet and TV customers
 
 Published:
-2026-12-24 14:00 UTC
+2026-12-27 15:37 UTC
 
 Summary:
-KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]
+Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/
+https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/
 
 ------------------------------------------------------------
 
 Title:
-PaperCut NG, MF servers targeted in AI-assisted zero-day attacks
+Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
 
 Published:
-2026-12-24 13:02 UTC
+2026-12-26 16:49 UTC
 
 Summary:
-Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]
+Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/
+https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
 
 ------------------------------------------------------------
 
 Title:
-Microsoft shares mitigations for unpatched Windows SMB flaw
+Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
 
 Published:
-2026-12-24 10:50 UTC
+2026-12-26 15:32 UTC
 
 Summary:
-Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]
+Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/
+https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/
 
 ------------------------------------------------------------
 
 Title:
-MongoDB warns of critical flaw enabling admin password resets
+Kali Linux 2026.4 released with 5 new tools, GNOME 51
 
 Published:
-2026-12-24 09:49 UTC
+2026-12-26 14:31 UTC
 
 Summary:
-MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]
+Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/
+https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/
 
 ------------------------------------------------------------
 
 ============================================================
 SOURCE : Cybersecurity Dive
 ============================================================
+
+[No articles in the last 48h - showing latest available]
 
 Title:
 Orlando Health reports cyber incident disrupting phones, IT systems
@@ -171,10 +177,38 @@ Published:
 2026-12-23 16:00 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/Q4lJFSprRdSMyvyexu4FdXmFyHUyai9o-c4bjJa9-2o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAxNjMwMDk4LmpwZw==.webp" /></div></figure>Orlando Health, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.
+<figure><div><img src="https://imgproxy.divecdn.com/Q4lJFSprRdSMyvyexu4FdXmFyHUyai9o-c4bjJa9-2o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAxNjMwMDk4LmpwZw==.webp" /></div></figure>The health system, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.
 
 URL:
 https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/
+
+------------------------------------------------------------
+
+Title:
+Congress tees up cybersecurity help for water utilities in 2 major bills
+
+Published:
+2026-12-23 15:47 UTC
+
+Summary:
+<figure><div><img src="https://imgproxy.divecdn.com/JADFScCEOwTdI-a0EMwmkuRmDDRlKdMpV7ch4HNw7cY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMDk5OTMxMjc2LmpwZw==.webp" /></div></figure>Lawmakers authorized aid that experts say is long overdue &mdash; but the programs still need funding.
+
+URL:
+https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/
+
+------------------------------------------------------------
+
+Title:
+Erie Insurance discloses operations disruption, data theft from cyberattack
+
+Published:
+2026-12-23 14:44 UTC
+
+Summary:
+<figure><div><img src="https://imgproxy.divecdn.com/lNMVUGxXIhO9O-l9yGG7SF_cdKCrUYR7tAdQlEDNOhs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDY0NjcyMDQwX0VhbnM2MjUuanBn.webp" /></div></figure>The incident is the latest in a series of recent attacks hitting insurance and financial services firms. 
+
+URL:
+https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/
 
 ------------------------------------------------------------
 
@@ -236,6 +270,8 @@ https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-in
 SOURCE : Palo Alto Unit42
 ============================================================
 
+[No articles in the last 48h - showing latest available]
+
 Title:
 2026 Wrapped: Unit 42 Insights Edition
 
@@ -248,6 +284,36 @@ The post <a href="https://unit42.paloaltonetworks.com/2026-insights-wrapped/">20
 
 URL:
 https://unit42.paloaltonetworks.com/2026-insights-wrapped/
+
+------------------------------------------------------------
+
+Title:
+A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127
+
+Published:
+2026-12-22 23:00 UTC
+
+Summary:
+Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers.
+The post <a href="https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/">A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+
+URL:
+https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/
+
+------------------------------------------------------------
+
+Title:
+Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks
+
+Published:
+2026-12-21 22:15 UTC
+
+Summary:
+We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.
+The post <a href="https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/">Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+
+URL:
+https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/
 
 ------------------------------------------------------------
 
@@ -634,6 +700,8 @@ http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html
 SOURCE : Microsoft Security Blog
 ============================================================
 
+[No articles in the last 48h - showing latest available]
+
 Title:
 Behind the prompts: What agentic attackers’ own conversations reveal
 
@@ -646,6 +714,36 @@ The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behin
 
 URL:
 https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
+
+------------------------------------------------------------
+
+Title:
+Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access
+
+Published:
+2026-12-23 03:35 UTC
+
+Summary:
+Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/">Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+
+URL:
+https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
+
+------------------------------------------------------------
+
+Title:
+Defending against a critical JSON.parse vulnerability in Node.js
+
+Published:
+2026-12-23 02:43 UTC
+
+Summary:
+CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/">Defending against a critical JSON.parse vulnerability in Node.js</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+
+URL:
+https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/
 
 ------------------------------------------------------------
 
