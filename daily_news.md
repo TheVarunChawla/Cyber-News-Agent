@@ -1,92 +1,95 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-28 08:26 UTC_
+_Last run: 2026-12-30 08:07 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups
+CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach
 
 Published:
-2026-12-28 05:46 UTC
+2026-12-30 05:18 UTC
 
 Summary:
-A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists.
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
 
-The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw
+Details of the flaws are below -
+
+
+  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external
 
 URL:
-https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html
+https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html
 
 ------------------------------------------------------------
 
 Title:
-Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved
+Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials
 
 Published:
-2026-12-28 04:34 UTC
+2026-12-30 02:38 UTC
 
 Summary:
-An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week.
+An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.
 
-The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe,
+The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.
+
+The demo gave visitors administrator credentials for
 
 URL:
-https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html
+https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
 
 ------------------------------------------------------------
 
 Title:
-Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled
+Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
 
 Published:
-2026-12-28 04:16 UTC
+2026-12-29 16:11 UTC
 
 Summary:
-A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable.
+Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.
 
-The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages.
+The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.
 
-The vulnerability, tracked as
+"The attacker exploited a vulnerability involving an employee
 
 URL:
-https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html
+https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
 
 ------------------------------------------------------------
 
 Title:
-Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public
+Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code
 
 Published:
-2026-12-28 03:49 UTC
+2026-12-29 16:11 UTC
 
 Summary:
-Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code.
+Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.
 
-HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can
+In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a "fraud prevention test" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.
 
 URL:
-https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html
+https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html
 
 ------------------------------------------------------------
 
 Title:
-Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks
+QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough
 
 Published:
-2026-12-28 03:04 UTC
+2026-12-29 16:07 UTC
 
 Summary:
-Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday.
+Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.
 
-The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw.
-
-The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the
+The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will
 
 URL:
-https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html
+https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
 
 ------------------------------------------------------------
 
@@ -95,72 +98,72 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-Vodafone data breach exposes banking details of some UK customers
+PaperCut patches seven flaws exploited in zero-day attacks
 
 Published:
-2026-12-27 16:40 UTC
+2026-12-29 20:36 UTC
 
 Summary:
-Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]
+PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/
+https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
 
 ------------------------------------------------------------
 
 Title:
-Rogers warns of data breach impacting internet and TV customers
+Hackers exploit critical RCE flaw in ByteDance AI agent
 
 Published:
-2026-12-27 15:37 UTC
+2026-12-29 19:17 UTC
 
 Summary:
-Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]
+A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/
+https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
 
 ------------------------------------------------------------
 
 Title:
-Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
+Wyoming declares state of emergency after flood of cyberattacks
 
 Published:
-2026-12-26 16:49 UTC
+2026-12-29 16:32 UTC
 
 Summary:
-Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]
+The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/
 
 ------------------------------------------------------------
 
 Title:
-Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+Google confirms hackers stole Gemini 4 AI model code in breach
 
 Published:
-2026-12-26 15:32 UTC
+2026-12-29 15:00 UTC
 
 Summary:
-Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]
+Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/
+https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
 
 ------------------------------------------------------------
 
 Title:
-Kali Linux 2026.4 released with 5 new tools, GNOME 51
+Hidden Claude Code data collector used on less than 10% of users
 
 Published:
-2026-12-26 14:31 UTC
+2026-12-29 14:43 UTC
 
 Summary:
-Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]
+Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/
+https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/
 
 ------------------------------------------------------------
 
@@ -177,7 +180,7 @@ Published:
 2026-12-23 16:00 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/Q4lJFSprRdSMyvyexu4FdXmFyHUyai9o-c4bjJa9-2o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAxNjMwMDk4LmpwZw==.webp" /></div></figure>The health system, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.
+<figure><div><img src="https://imgproxy.divecdn.com/Q4lJFSprRdSMyvyexu4FdXmFyHUyai9o-c4bjJa9-2o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAxNjMwMDk4LmpwZw==.webp" /></div></figure>Orlando Health, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.
 
 URL:
 https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/
@@ -185,30 +188,30 @@ https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it
 ------------------------------------------------------------
 
 Title:
-Congress tees up cybersecurity help for water utilities in 2 major bills
+Enterprises find technical debt lurking in AI-generated code
 
 Published:
-2026-12-23 15:47 UTC
+2026-12-22 16:00 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/JADFScCEOwTdI-a0EMwmkuRmDDRlKdMpV7ch4HNw7cY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMDk5OTMxMjc2LmpwZw==.webp" /></div></figure>Lawmakers authorized aid that experts say is long overdue &mdash; but the programs still need funding.
+Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian.
 
 URL:
-https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/
+https://www.cybersecuritydive.com/news/enterprises-technical-debt-generated-code/886575/
 
 ------------------------------------------------------------
 
 Title:
-Erie Insurance discloses operations disruption, data theft from cyberattack
+Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials
 
 Published:
-2026-12-23 14:44 UTC
+2026-12-22 15:36 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/lNMVUGxXIhO9O-l9yGG7SF_cdKCrUYR7tAdQlEDNOhs/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDY0NjcyMDQwX0VhbnM2MjUuanBn.webp" /></div></figure>The incident is the latest in a series of recent attacks hitting insurance and financial services firms. 
+<figure><div><img src="https://imgproxy.divecdn.com/nVrw5rdF9p8cPaeSAY4NsHBBdWAS4A5HVCLPASAcT4U/g:nowe:0:305/c:3000:1694/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU5ODY3MDU1XzZwa3RQM0UuanBn.webp" /></div></figure>A threat actor operating from the Asia-Pacific region compromised multiple Microsoft 365 tenants.
 
 URL:
-https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/
+https://www.cybersecuritydive.com/news/ivanti-suspends-itsm-cloud-services-ai-attacker-steals-creden/886566/
 
 ------------------------------------------------------------
 
@@ -270,50 +273,18 @@ https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-in
 SOURCE : Palo Alto Unit42
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-2026 Wrapped: Unit 42 Insights Edition
+Abuse With RMMs: The Needle in a Haystack
 
 Published:
-2026-12-23 23:00 UTC
+2026-12-28 15:00 UTC
 
 Summary:
-Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. 
-The post <a href="https://unit42.paloaltonetworks.com/2026-insights-wrapped/">2026 Wrapped: Unit 42 Insights Edition</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.
+The post <a href="https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/">Abuse With RMMs: The Needle in a Haystack</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
 
 URL:
-https://unit42.paloaltonetworks.com/2026-insights-wrapped/
-
-------------------------------------------------------------
-
-Title:
-A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127
-
-Published:
-2026-12-22 23:00 UTC
-
-Summary:
-Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers.
-The post <a href="https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/">A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
-
-URL:
-https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/
-
-------------------------------------------------------------
-
-Title:
-Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks
-
-Published:
-2026-12-21 22:15 UTC
-
-Summary:
-We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies.
-The post <a href="https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/">Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
-
-URL:
-https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/
+https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
 
 ------------------------------------------------------------
 
