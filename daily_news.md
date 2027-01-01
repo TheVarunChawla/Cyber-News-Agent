@@ -1,95 +1,92 @@
 # Daily Cyber Intelligence
 
-_Last run: 2026-12-30 08:07 UTC_
+_Last run: 2027-01-01 08:37 UTC_
 
 ============================================================
 SOURCE : The Hacker News
 ============================================================
 
 Title:
-CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach
+Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets
 
 Published:
-2026-12-30 05:18 UTC
+2027-01-01 07:02 UTC
 
 Summary:
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.
+Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications.
 
-Details of the flaws are below -
-
-
-  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external
+"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials," the company said in an advisory.
 
 URL:
-https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html
+https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html
 
 ------------------------------------------------------------
 
 Title:
-Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials
+Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens
 
 Published:
-2026-12-30 02:38 UTC
+2027-01-01 06:54 UTC
 
 Summary:
-An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week.
+Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data.
 
-The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8.
-
-The demo gave visitors administrator credentials for
+The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not
 
 URL:
-https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
+https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
 
 ------------------------------------------------------------
 
 Title:
-Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack
+CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation
 
 Published:
-2026-12-29 16:11 UTC
+2027-01-01 05:47 UTC
 
 Summary:
-Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code.
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform.
 
-The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models.
+The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by January 3, 2027.
 
-"The attacker exploited a vulnerability involving an employee
+"
 
 URL:
-https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
 
 ------------------------------------------------------------
 
 Title:
-Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code
+ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories
 
 Published:
-2026-12-29 16:11 UTC
+2027-01-01 02:03 UTC
 
 Summary:
-Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps.
+Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions.
 
-In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a "fraud prevention test" that was run on less than 10% of Free, Pro, Max, and Ultra accounts.
+AI is making things messier in both directions. Researchers are finding bugs faster, criminals are
 
 URL:
-https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html
+https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
 
 ------------------------------------------------------------
 
 Title:
-QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough
+ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks
 
 Published:
-2026-12-29 16:07 UTC
+2026-12-31 15:17 UTC
 
 Summary:
-Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them.
+ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform.
 
-The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will
+According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories.
+
+In
 
 URL:
-https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
+https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
 
 ------------------------------------------------------------
 
@@ -98,72 +95,72 @@ SOURCE : BleepingComputer
 ============================================================
 
 Title:
-PaperCut patches seven flaws exploited in zero-day attacks
+Virginia declares state of emergency over escalating AI cyberattacks
 
 Published:
-2026-12-29 20:36 UTC
+2026-12-31 20:56 UTC
 
 Summary:
-PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]
+Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
+https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
 
 ------------------------------------------------------------
 
 Title:
-Hackers exploit critical RCE flaw in ByteDance AI agent
+Anthropic confirms failed cyberattacks amid Google AI breach
 
 Published:
-2026-12-29 19:17 UTC
+2026-12-31 16:14 UTC
 
 Summary:
-A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]
+Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
+https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
 
 ------------------------------------------------------------
 
 Title:
-Wyoming declares state of emergency after flood of cyberattacks
+Vail Resorts data breach exposed personal info of 8.9 million guests
 
 Published:
-2026-12-29 16:32 UTC
+2026-12-31 15:49 UTC
 
 Summary:
-The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]
+Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/
+https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
 
 ------------------------------------------------------------
 
 Title:
-Google confirms hackers stole Gemini 4 AI model code in breach
+Zoho confirms data breach after hackers compromise employee accounts
 
 Published:
-2026-12-29 15:00 UTC
+2026-12-31 14:45 UTC
 
 Summary:
-Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]
+Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/
 
 ------------------------------------------------------------
 
 Title:
-Hidden Claude Code data collector used on less than 10% of users
+New Vim flaw allows Linux, macOS command execution when opening files
 
 Published:
-2026-12-29 14:43 UTC
+2026-12-31 08:15 UTC
 
 Summary:
-Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]
+A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]
 
 URL:
-https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/
+https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/
 
 ------------------------------------------------------------
 
@@ -171,47 +168,17 @@ https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code
 SOURCE : Cybersecurity Dive
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-Orlando Health reports cyber incident disrupting phones, IT systems
+US authorities urge abandonment of older encryption algorithms that AI can crack
 
 Published:
-2026-12-23 16:00 UTC
+2026-12-31 13:27 UTC
 
 Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/Q4lJFSprRdSMyvyexu4FdXmFyHUyai9o-c4bjJa9-2o/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAxNjMwMDk4LmpwZw==.webp" /></div></figure>Orlando Health, which operates across Florida, Alabama and Puerto Rico, hasn&rsquo;t disclosed how many locations were affected as it works to restore its systems.
+<figure><div><img src="https://imgproxy.divecdn.com/EtpiLUdaLumxbuI6TWrFsO9E1R0Yw4-m2dJbW2HiJHg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTgyMjI2NDUxLmpwZw==.webp" /></div></figure>The vulnerable algorithms are no longer widely used, but officials are concerned about lingering use in critical infrastructure.
 
 URL:
-https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/
-
-------------------------------------------------------------
-
-Title:
-Enterprises find technical debt lurking in AI-generated code
-
-Published:
-2026-12-22 16:00 UTC
-
-Summary:
-Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian.
-
-URL:
-https://www.cybersecuritydive.com/news/enterprises-technical-debt-generated-code/886575/
-
-------------------------------------------------------------
-
-Title:
-Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials
-
-Published:
-2026-12-22 15:36 UTC
-
-Summary:
-<figure><div><img src="https://imgproxy.divecdn.com/nVrw5rdF9p8cPaeSAY4NsHBBdWAS4A5HVCLPASAcT4U/g:nowe:0:305/c:3000:1694/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU5ODY3MDU1XzZwa3RQM0UuanBn.webp" /></div></figure>A threat actor operating from the Asia-Pacific region compromised multiple Microsoft 365 tenants.
-
-URL:
-https://www.cybersecuritydive.com/news/ivanti-suspends-itsm-cloud-services-ai-attacker-steals-creden/886566/
+https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/
 
 ------------------------------------------------------------
 
@@ -225,47 +192,17 @@ SOURCE : Trend Micro
 SOURCE : CISA
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities
+USG Follow-Up Joint Statement on Post Quantum Cryptography
 
 Published:
-2026-12-02 12:00 UTC
+2026-12-30 12:00 UTC
 
 Summary:
 
 
 URL:
-https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
-
-------------------------------------------------------------
-
-Title:
-CISA Announces Enhanced Reporting Form for Cyber Incidents
-
-Published:
-2026-11-09 12:00 UTC
-
-Summary:
-
-
-URL:
-https://www.cisa.gov/news-events/news/cisa-announces-enhanced-reporting-form-cyber-incidents
-
-------------------------------------------------------------
-
-Title:
-CISA, FBI, HHS, USDA, and DOT Urge Critical Infrastructure To Strengthen Industrial Refrigeration and Cold Chain Monitoring Systems Cybersecurity
-
-Published:
-2026-11-05 12:00 UTC
-
-Summary:
-
-
-URL:
-https://www.cisa.gov/news-events/news/cisa-fbi-hhs-usda-and-dot-urge-critical-infrastructure-strengthen-industrial-refrigeration-and-cold
+https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography
 
 ------------------------------------------------------------
 
@@ -274,17 +211,32 @@ SOURCE : Palo Alto Unit42
 ============================================================
 
 Title:
-Abuse With RMMs: The Needle in a Haystack
+Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns
 
 Published:
-2026-12-28 15:00 UTC
+2026-12-31 15:00 UTC
 
 Summary:
-Discover how attackers exploit legitimate RMM tools like ScreenConnect and AnyDesk to deploy malware, and how defenders can hunt malicious RMM abuse.
-The post <a href="https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/">Abuse With RMMs: The Needle in a Haystack</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale.
+The post <a href="https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/">Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
 
 URL:
-https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/
+https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/
+
+------------------------------------------------------------
+
+Title:
+Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails
+
+Published:
+2026-12-30 21:00 UTC
+
+Summary:
+Our fictional fintech test proves ARTEX ignores prompt-based guardrails. For AOFs, defenders must enforce hard, external limits.
+The post <a href="https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/">Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails</a> appeared first on <a href="https://unit42.paloaltonetworks.com">Unit 42</a>.
+
+URL:
+https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/
 
 ------------------------------------------------------------
 
@@ -671,50 +623,33 @@ http://security.googleblog.com/2026/04/protecting-cookies-with-device-bound.html
 SOURCE : Microsoft Security Blog
 ============================================================
 
-[No articles in the last 48h - showing latest available]
-
 Title:
-Behind the prompts: What agentic attackers’ own conversations reveal
+Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash
 
 Published:
-2026-12-23 22:22 UTC
+2026-12-31 20:00 UTC
 
 Summary:
-AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/">Behind the prompts: What agentic attackers’ own conversations reveal</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/">Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash </a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/
+https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/
 
 ------------------------------------------------------------
 
 Title:
-Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access
+Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks
 
 Published:
-2026-12-23 03:35 UTC
+2026-12-30 21:00 UTC
 
 Summary:
-Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/">Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
+Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week.
+The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/">Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
 
 URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/
-
-------------------------------------------------------------
-
-Title:
-Defending against a critical JSON.parse vulnerability in Node.js
-
-Published:
-2026-12-23 02:43 UTC
-
-Summary:
-CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.
-The post <a href="https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/">Defending against a critical JSON.parse vulnerability in Node.js</a> appeared first on <a href="https://www.microsoft.com/en-us/security/blog">Microsoft Security Blog</a>.
-
-URL:
-https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/
+https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/
 
 ------------------------------------------------------------
 
